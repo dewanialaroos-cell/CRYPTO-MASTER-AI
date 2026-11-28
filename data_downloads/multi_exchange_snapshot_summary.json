@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-11-28T17:50:42.070899+00:00",
+  "created_at": "2026-11-28T22:59:57.803495+00:00",
   "exchanges": {
     "binance": {
       "status": "unavailable",
@@ -59,7 +59,7 @@
     }
   },
   "order_book_rows": 108,
-  "fundamentals_rows": 10254,
+  "fundamentals_rows": 10308,
   "note": "Public snapshots are current observations, not historical order-book or liquidation records.",
   "order_book_labeled_rows": 0
 }
