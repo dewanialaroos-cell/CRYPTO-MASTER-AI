@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-01T03:16:44.226071+00:00",
+  "created_at": "2026-12-01T21:36:06.822225+00:00",
   "exchanges": {
     "binance": {
       "status": "unavailable",
@@ -43,9 +43,8 @@
       "failures": 0
     },
     "htx": {
-      "status": "queried",
-      "markets_ok": 6,
-      "failures": 0
+      "status": "unavailable",
+      "reason": "RequestTimeout: htx GET https://api.hbdm.vn/api/v1/contract_contract_info"
     },
     "bitstamp": {
       "status": "queried",
@@ -59,7 +58,7 @@
     }
   },
   "order_book_rows": 108,
-  "fundamentals_rows": 10632,
+  "fundamentals_rows": 10680,
   "note": "Public snapshots are current observations, not historical order-book or liquidation records.",
   "order_book_labeled_rows": 0
 }
