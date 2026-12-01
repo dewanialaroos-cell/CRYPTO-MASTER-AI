@@ -2,26 +2,26 @@
   "version": 1,
   "pending": [
     {
+      "symbol": "HYPE/USDT",
+      "signal": "LONG",
+      "entry": 70.441,
+      "created": 1796125077.8593419
+    },
+    {
+      "symbol": "XNVDA/USDT",
+      "signal": "LONG",
+      "entry": 160.31,
+      "created": 1796125077.859343
+    },
+    {
       "symbol": "TRX/USDT",
       "signal": "SHORT",
-      "entry": 0.29373,
-      "created": 1796079423.84701
-    },
-    {
-      "symbol": "ELSA/USDT",
-      "signal": "LONG",
-      "entry": 0.11356,
-      "created": 1796079423.8470109
-    },
-    {
-      "symbol": "ASTER/USDT",
-      "signal": "SHORT",
-      "entry": 0.4747,
-      "created": 1796079423.8470113
+      "entry": 0.29122,
+      "created": 1796125077.8593435
     }
   ],
-  "total": 3140,
-  "hits": 1445,
+  "total": 3143,
+  "hits": 1446,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -9014,6 +9014,30 @@
       "created": 1796031447.82891,
       "hit": false,
       "resolved_at": 1796079423.8457284
+    },
+    {
+      "id": "TRX/USDT|SHORT|1796079423.84701",
+      "symbol": "TRX/USDT",
+      "signal": "SHORT",
+      "created": 1796079423.84701,
+      "hit": true,
+      "resolved_at": 1796125077.8583713
+    },
+    {
+      "id": "ELSA/USDT|LONG|1796079423.8470109",
+      "symbol": "ELSA/USDT",
+      "signal": "LONG",
+      "created": 1796079423.8470109,
+      "hit": false,
+      "resolved_at": 1796125077.8583713
+    },
+    {
+      "id": "ASTER/USDT|SHORT|1796079423.8470113",
+      "symbol": "ASTER/USDT",
+      "signal": "SHORT",
+      "created": 1796079423.8470113,
+      "hit": false,
+      "resolved_at": 1796125077.8583713
     }
   ]
 }
