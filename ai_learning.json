@@ -2,25 +2,67 @@
   "version": 1,
   "pending": [
     {
-      "symbol": "HYPE/USDT",
-      "signal": "LONG",
-      "entry": 70.441,
-      "created": 1796125077.8593419
-    },
-    {
-      "symbol": "XNVDA/USDT",
-      "signal": "LONG",
-      "entry": 160.31,
-      "created": 1796125077.859343
-    },
-    {
-      "symbol": "TRX/USDT",
+      "symbol": "KCS/USDT",
       "signal": "SHORT",
-      "entry": 0.29122,
-      "created": 1796125077.8593435
+      "entry": 5.815,
+      "created": 1796203811.3831186
+    },
+    {
+      "symbol": "ASTER/USDT",
+      "signal": "SHORT",
+      "entry": 0.4804,
+      "created": 1796203811.3831193
+    },
+    {
+      "symbol": "XRP/USDT",
+      "signal": "SHORT",
+      "entry": 0.9433,
+      "created": 1796203811.38312
+    },
+    {
+      "symbol": "WLFI/USDT",
+      "signal": "SHORT",
+      "entry": 0.01396,
+      "created": 1796203811.3831203
+    },
+    {
+      "symbol": "LINK/USDT",
+      "signal": "SHORT",
+      "entry": 8.95,
+      "created": 1796203811.383121
+    },
+    {
+      "symbol": "SHIB/USDT",
+      "signal": "SHORT",
+      "entry": 3.636e-06,
+      "created": 1796203811.3831215
+    },
+    {
+      "symbol": "ETH/USDT",
+      "signal": "SHORT",
+      "entry": 1673.37,
+      "created": 1796203811.3831217
+    },
+    {
+      "symbol": "TAO/USDT",
+      "signal": "SHORT",
+      "entry": 182.04,
+      "created": 1796203811.3831234
+    },
+    {
+      "symbol": "PEPE/USDT",
+      "signal": "SHORT",
+      "entry": 3.439e-06,
+      "created": 1796203811.383124
+    },
+    {
+      "symbol": "AVAX/USDT",
+      "signal": "SHORT",
+      "entry": 6.491,
+      "created": 1796203811.383125
     }
   ],
-  "total": 3143,
+  "total": 3146,
   "hits": 1446,
   "resolved": [
     {
@@ -9038,6 +9080,30 @@
       "created": 1796079423.8470113,
       "hit": false,
       "resolved_at": 1796125077.8583713
+    },
+    {
+      "id": "HYPE/USDT|LONG|1796125077.8593419",
+      "symbol": "HYPE/USDT",
+      "signal": "LONG",
+      "created": 1796125077.8593419,
+      "hit": false,
+      "resolved_at": 1796203811.3824463
+    },
+    {
+      "id": "XNVDA/USDT|LONG|1796125077.859343",
+      "symbol": "XNVDA/USDT",
+      "signal": "LONG",
+      "created": 1796125077.859343,
+      "hit": false,
+      "resolved_at": 1796203811.3824463
+    },
+    {
+      "id": "TRX/USDT|SHORT|1796125077.8593435",
+      "symbol": "TRX/USDT",
+      "signal": "SHORT",
+      "created": 1796125077.8593435,
+      "hit": false,
+      "resolved_at": 1796203811.3824463
     }
   ]
 }
