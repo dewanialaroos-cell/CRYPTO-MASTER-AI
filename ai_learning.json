@@ -2,68 +2,68 @@
   "version": 1,
   "pending": [
     {
-      "symbol": "UNI/USDT",
+      "symbol": "KCS/USDT",
       "signal": "SHORT",
-      "entry": 4.117,
-      "created": 1796402685.9693563
+      "entry": 4.577,
+      "created": 1796427328.0712028
     },
     {
-      "symbol": "BTC/USDT",
+      "symbol": "ADA/USDT",
       "signal": "SHORT",
-      "entry": 50578.9,
-      "created": 1796402685.969357
-    },
-    {
-      "symbol": "DOGE/USDT",
-      "signal": "SHORT",
-      "entry": 0.05471,
-      "created": 1796402685.9693575
-    },
-    {
-      "symbol": "BNB/USDT",
-      "signal": "SHORT",
-      "entry": 494.93,
-      "created": 1796402685.9693577
+      "entry": 0.1206,
+      "created": 1796427328.0712042
     },
     {
       "symbol": "XRP/USDT",
       "signal": "SHORT",
-      "entry": 0.8016,
-      "created": 1796402685.969358
+      "entry": 0.7206,
+      "created": 1796427328.0712047
+    },
+    {
+      "symbol": "XNVDA/USDT",
+      "signal": "SHORT",
+      "entry": 134.04,
+      "created": 1796427328.0712051
+    },
+    {
+      "symbol": "BNB/USDT",
+      "signal": "SHORT",
+      "entry": 429.57,
+      "created": 1796427328.0712056
     },
     {
       "symbol": "ETH/USDT",
       "signal": "SHORT",
-      "entry": 1550.36,
-      "created": 1796402685.9693584
-    },
-    {
-      "symbol": "SOL/USDT",
-      "signal": "SHORT",
-      "entry": 64.06,
-      "created": 1796402685.9693587
-    },
-    {
-      "symbol": "SUI/USDT",
-      "signal": "SHORT",
-      "entry": 0.618,
-      "created": 1796402685.96936
-    },
-    {
-      "symbol": "SHIB/USDT",
-      "signal": "SHORT",
-      "entry": 3.36e-06,
-      "created": 1796402685.9693606
+      "entry": 1419.76,
+      "created": 1796427328.071206
     },
     {
       "symbol": "ENA/USDT",
       "signal": "SHORT",
-      "entry": 0.09568,
-      "created": 1796402685.9693613
+      "entry": 0.08478,
+      "created": 1796427328.0712063
+    },
+    {
+      "symbol": "TAO/USDT",
+      "signal": "SHORT",
+      "entry": 143.42,
+      "created": 1796427328.071208
+    },
+    {
+      "symbol": "BTC/USDT",
+      "signal": "SHORT",
+      "entry": 45167.1,
+      "created": 1796427328.0712087
+    },
+    {
+      "symbol": "SUI/USDT",
+      "signal": "SHORT",
+      "entry": 0.5518,
+      "created": 1796427328.0712092
     }
   ],
-  "total": 3175,
-  "hits": 1468,
+  "total": 3185,
+  "hits": 1478,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -9336,6 +9336,86 @@
       "created": 1796370453.3717206,
       "hit": true,
       "resolved_at": 1796402685.9682746
+    },
+    {
+      "id": "UNI/USDT|SHORT|1796402685.9693563",
+      "symbol": "UNI/USDT",
+      "signal": "SHORT",
+      "created": 1796402685.9693563,
+      "hit": true,
+      "resolved_at": 1796427328.0698555
+    },
+    {
+      "id": "BTC/USDT|SHORT|1796402685.969357",
+      "symbol": "BTC/USDT",
+      "signal": "SHORT",
+      "created": 1796402685.969357,
+      "hit": true,
+      "resolved_at": 1796427328.0698555
+    },
+    {
+      "id": "DOGE/USDT|SHORT|1796402685.9693575",
+      "symbol": "DOGE/USDT",
+      "signal": "SHORT",
+      "created": 1796402685.9693575,
+      "hit": true,
+      "resolved_at": 1796427328.0698555
+    },
+    {
+      "id": "BNB/USDT|SHORT|1796402685.9693577",
+      "symbol": "BNB/USDT",
+      "signal": "SHORT",
+      "created": 1796402685.9693577,
+      "hit": true,
+      "resolved_at": 1796427328.0698555
+    },
+    {
+      "id": "XRP/USDT|SHORT|1796402685.969358",
+      "symbol": "XRP/USDT",
+      "signal": "SHORT",
+      "created": 1796402685.969358,
+      "hit": true,
+      "resolved_at": 1796427328.0698555
+    },
+    {
+      "id": "ETH/USDT|SHORT|1796402685.9693584",
+      "symbol": "ETH/USDT",
+      "signal": "SHORT",
+      "created": 1796402685.9693584,
+      "hit": true,
+      "resolved_at": 1796427328.0698555
+    },
+    {
+      "id": "SOL/USDT|SHORT|1796402685.9693587",
+      "symbol": "SOL/USDT",
+      "signal": "SHORT",
+      "created": 1796402685.9693587,
+      "hit": true,
+      "resolved_at": 1796427328.0698555
+    },
+    {
+      "id": "SUI/USDT|SHORT|1796402685.96936",
+      "symbol": "SUI/USDT",
+      "signal": "SHORT",
+      "created": 1796402685.96936,
+      "hit": true,
+      "resolved_at": 1796427328.0698555
+    },
+    {
+      "id": "SHIB/USDT|SHORT|1796402685.9693606",
+      "symbol": "SHIB/USDT",
+      "signal": "SHORT",
+      "created": 1796402685.9693606,
+      "hit": true,
+      "resolved_at": 1796427328.0698555
+    },
+    {
+      "id": "ENA/USDT|SHORT|1796402685.9693613",
+      "symbol": "ENA/USDT",
+      "signal": "SHORT",
+      "created": 1796402685.9693613,
+      "hit": true,
+      "resolved_at": 1796427328.0698555
     }
   ]
 }
