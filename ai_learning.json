@@ -2,14 +2,26 @@
   "version": 1,
   "pending": [
     {
-      "symbol": "NEAR/USDT",
+      "symbol": "PIEVERSE/USDT",
+      "signal": "LONG",
+      "entry": 4.413,
+      "created": 1796642632.0153508
+    },
+    {
+      "symbol": "LIT/USDT",
       "signal": "SHORT",
-      "entry": 2.853,
-      "created": 1796608896.8846076
+      "entry": 1.997,
+      "created": 1796642632.0153518
+    },
+    {
+      "symbol": "XNVDA/USDT",
+      "signal": "SHORT",
+      "entry": 133.37,
+      "created": 1796642632.0153525
     }
   ],
-  "total": 3237,
-  "hits": 1495,
+  "total": 3238,
+  "hits": 1496,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -9778,6 +9790,14 @@
       "created": 1796588512.9836092,
       "hit": false,
       "resolved_at": 1796608896.8841174
+    },
+    {
+      "id": "NEAR/USDT|SHORT|1796608896.8846076",
+      "symbol": "NEAR/USDT",
+      "signal": "SHORT",
+      "created": 1796608896.8846076,
+      "hit": true,
+      "resolved_at": 1796642632.0145643
     }
   ]
 }
