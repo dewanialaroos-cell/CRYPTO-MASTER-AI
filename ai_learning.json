@@ -2,19 +2,13 @@
   "version": 1,
   "pending": [
     {
-      "symbol": "ADA/USDT",
+      "symbol": "NEAR/USDT",
       "signal": "SHORT",
-      "entry": 0.1244,
-      "created": 1796558361.0681992
-    },
-    {
-      "symbol": "ETH/USDT",
-      "signal": "SHORT",
-      "entry": 1449.05,
-      "created": 1796588512.9836092
+      "entry": 2.853,
+      "created": 1796608896.8846076
     }
   ],
-  "total": 3236,
+  "total": 3237,
   "hits": 1495,
   "resolved": [
     {
@@ -9776,6 +9770,14 @@
       "created": 1796558361.0682025,
       "hit": false,
       "resolved_at": 1796588512.9821079
+    },
+    {
+      "id": "ETH/USDT|SHORT|1796588512.9836092",
+      "symbol": "ETH/USDT",
+      "signal": "SHORT",
+      "created": 1796588512.9836092,
+      "hit": false,
+      "resolved_at": 1796608896.8841174
     }
   ]
 }
