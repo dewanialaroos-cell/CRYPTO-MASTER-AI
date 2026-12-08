@@ -2,26 +2,68 @@
   "version": 1,
   "pending": [
     {
-      "symbol": "PIEVERSE/USDT",
-      "signal": "LONG",
-      "entry": 4.413,
-      "created": 1796642632.0153508
+      "symbol": "HYPE/USDT",
+      "signal": "SHORT",
+      "entry": 57.874,
+      "created": 1796690636.343268
+    },
+    {
+      "symbol": "ETH/USDT",
+      "signal": "SHORT",
+      "entry": 1433.17,
+      "created": 1796690636.3432693
+    },
+    {
+      "symbol": "BNB/USDT",
+      "signal": "SHORT",
+      "entry": 448.21,
+      "created": 1796690636.3432698
+    },
+    {
+      "symbol": "UNI/USDT",
+      "signal": "SHORT",
+      "entry": 3.895,
+      "created": 1796690636.3432703
+    },
+    {
+      "symbol": "SOL/USDT",
+      "signal": "SHORT",
+      "entry": 59.08,
+      "created": 1796690636.343271
+    },
+    {
+      "symbol": "LINK/USDT",
+      "signal": "SHORT",
+      "entry": 7.392,
+      "created": 1796690636.3432715
+    },
+    {
+      "symbol": "DOGE/USDT",
+      "signal": "SHORT",
+      "entry": 0.04836,
+      "created": 1796690636.343272
+    },
+    {
+      "symbol": "ZEC/USDT",
+      "signal": "SHORT",
+      "entry": 745.54,
+      "created": 1796690636.3432748
     },
     {
       "symbol": "LIT/USDT",
       "signal": "SHORT",
-      "entry": 1.997,
-      "created": 1796642632.0153518
+      "entry": 1.8703,
+      "created": 1796690636.3432763
     },
     {
-      "symbol": "XNVDA/USDT",
+      "symbol": "ENA/USDT",
       "signal": "SHORT",
-      "entry": 133.37,
-      "created": 1796642632.0153525
+      "entry": 0.08847,
+      "created": 1796690636.343277
     }
   ],
-  "total": 3238,
-  "hits": 1496,
+  "total": 3241,
+  "hits": 1498,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -9798,6 +9840,30 @@
       "created": 1796608896.8846076,
       "hit": true,
       "resolved_at": 1796642632.0145643
+    },
+    {
+      "id": "PIEVERSE/USDT|LONG|1796642632.0153508",
+      "symbol": "PIEVERSE/USDT",
+      "signal": "LONG",
+      "created": 1796642632.0153508,
+      "hit": false,
+      "resolved_at": 1796690636.3422966
+    },
+    {
+      "id": "LIT/USDT|SHORT|1796642632.0153518",
+      "symbol": "LIT/USDT",
+      "signal": "SHORT",
+      "created": 1796642632.0153518,
+      "hit": true,
+      "resolved_at": 1796690636.3422966
+    },
+    {
+      "id": "XNVDA/USDT|SHORT|1796642632.0153525",
+      "symbol": "XNVDA/USDT",
+      "signal": "SHORT",
+      "created": 1796642632.0153525,
+      "hit": true,
+      "resolved_at": 1796690636.3422966
     }
   ]
 }
