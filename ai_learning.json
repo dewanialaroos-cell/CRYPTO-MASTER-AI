@@ -8,44 +8,26 @@
       "created": 1796769406.4989505
     },
     {
-      "symbol": "PIEVERSE/USDT",
+      "symbol": "ELSA/USDT",
       "signal": "LONG",
-      "entry": 4.2258,
-      "created": 1796769406.4989517
+      "entry": 0.10879,
+      "created": 1796800422.9271388
     },
     {
       "symbol": "ZETA/USDT",
       "signal": "LONG",
-      "entry": 0.16109,
-      "created": 1796769406.4989524
+      "entry": 0.08868,
+      "created": 1796800422.9271402
     },
     {
-      "symbol": "UNI/USDT",
-      "signal": "SHORT",
-      "entry": 3.872,
-      "created": 1796769406.4989526
-    },
-    {
-      "symbol": "TAO/USDT",
-      "signal": "SHORT",
-      "entry": 150.26,
-      "created": 1796769406.498953
-    },
-    {
-      "symbol": "XNVDA/USDT",
-      "signal": "SHORT",
-      "entry": 130.81,
-      "created": 1796769406.4989538
-    },
-    {
-      "symbol": "DOT/USDT",
-      "signal": "SHORT",
-      "entry": 0.5277,
-      "created": 1796769406.4989543
+      "symbol": "PIEVERSE/USDT",
+      "signal": "LONG",
+      "entry": 4.1247,
+      "created": 1796800422.9271412
     }
   ],
-  "total": 3257,
-  "hits": 1501,
+  "total": 3263,
+  "hits": 1505,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -9974,6 +9956,54 @@
       "created": 1796728882.4495575,
       "hit": false,
       "resolved_at": 1796769406.4975586
+    },
+    {
+      "id": "PIEVERSE/USDT|LONG|1796769406.4989517",
+      "symbol": "PIEVERSE/USDT",
+      "signal": "LONG",
+      "created": 1796769406.4989517,
+      "hit": false,
+      "resolved_at": 1796800422.9256773
+    },
+    {
+      "id": "ZETA/USDT|LONG|1796769406.4989524",
+      "symbol": "ZETA/USDT",
+      "signal": "LONG",
+      "created": 1796769406.4989524,
+      "hit": false,
+      "resolved_at": 1796800422.9256773
+    },
+    {
+      "id": "UNI/USDT|SHORT|1796769406.4989526",
+      "symbol": "UNI/USDT",
+      "signal": "SHORT",
+      "created": 1796769406.4989526,
+      "hit": true,
+      "resolved_at": 1796800422.9256773
+    },
+    {
+      "id": "TAO/USDT|SHORT|1796769406.498953",
+      "symbol": "TAO/USDT",
+      "signal": "SHORT",
+      "created": 1796769406.498953,
+      "hit": true,
+      "resolved_at": 1796800422.9256773
+    },
+    {
+      "id": "XNVDA/USDT|SHORT|1796769406.4989538",
+      "symbol": "XNVDA/USDT",
+      "signal": "SHORT",
+      "created": 1796769406.4989538,
+      "hit": true,
+      "resolved_at": 1796800422.9256773
+    },
+    {
+      "id": "DOT/USDT|SHORT|1796769406.4989543",
+      "symbol": "DOT/USDT",
+      "signal": "SHORT",
+      "created": 1796769406.4989543,
+      "hit": true,
+      "resolved_at": 1796800422.9256773
     }
   ]
 }
