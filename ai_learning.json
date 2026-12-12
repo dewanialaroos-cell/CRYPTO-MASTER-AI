@@ -2,68 +2,32 @@
   "version": 1,
   "pending": [
     {
+      "symbol": "ELSA/USDT",
+      "signal": "LONG",
+      "entry": 0.11443,
+      "created": 1797073906.7034776
+    },
+    {
+      "symbol": "PONS/USDT",
+      "signal": "LONG",
+      "entry": 0.13526,
+      "created": 1797073906.7034786
+    },
+    {
       "symbol": "VERITY/USDT",
       "signal": "SHORT",
-      "entry": 0.0646,
-      "created": 1797023136.7727559
-    },
-    {
-      "symbol": "ZEC/USDT",
-      "signal": "SHORT",
-      "entry": 701.75,
-      "created": 1797023136.772757
-    },
-    {
-      "symbol": "DOGE/USDT",
-      "signal": "SHORT",
-      "entry": 0.04696,
-      "created": 1797023136.7727575
-    },
-    {
-      "symbol": "ETH/USDT",
-      "signal": "SHORT",
-      "entry": 1437.63,
-      "created": 1797023136.772758
+      "entry": 0.0596,
+      "created": 1797073906.7034788
     },
     {
       "symbol": "NEAR/USDT",
       "signal": "SHORT",
-      "entry": 2.532,
-      "created": 1797023136.7727585
-    },
-    {
-      "symbol": "ASTER/USDT",
-      "signal": "SHORT",
-      "entry": 0.3904,
-      "created": 1797023136.7727592
-    },
-    {
-      "symbol": "UNI/USDT",
-      "signal": "SHORT",
-      "entry": 3.73,
-      "created": 1797023136.7727594
-    },
-    {
-      "symbol": "SUI/USDT",
-      "signal": "SHORT",
-      "entry": 0.5741,
-      "created": 1797023136.7727616
-    },
-    {
-      "symbol": "XRP/USDT",
-      "signal": "SHORT",
-      "entry": 0.77,
-      "created": 1797023136.772762
-    },
-    {
-      "symbol": "SOL/USDT",
-      "signal": "SHORT",
-      "entry": 56.19,
-      "created": 1797023136.7727625
+      "entry": 2.55,
+      "created": 1797073906.7034793
     }
   ],
-  "total": 3289,
-  "hits": 1523,
+  "total": 3299,
+  "hits": 1525,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -10248,6 +10212,86 @@
       "created": 1796962622.5000618,
       "hit": false,
       "resolved_at": 1797023136.7715473
+    },
+    {
+      "id": "VERITY/USDT|SHORT|1797023136.7727559",
+      "symbol": "VERITY/USDT",
+      "signal": "SHORT",
+      "created": 1797023136.7727559,
+      "hit": true,
+      "resolved_at": 1797073906.7022433
+    },
+    {
+      "id": "ZEC/USDT|SHORT|1797023136.772757",
+      "symbol": "ZEC/USDT",
+      "signal": "SHORT",
+      "created": 1797023136.772757,
+      "hit": false,
+      "resolved_at": 1797073906.7022433
+    },
+    {
+      "id": "DOGE/USDT|SHORT|1797023136.7727575",
+      "symbol": "DOGE/USDT",
+      "signal": "SHORT",
+      "created": 1797023136.7727575,
+      "hit": false,
+      "resolved_at": 1797073906.7022433
+    },
+    {
+      "id": "ETH/USDT|SHORT|1797023136.772758",
+      "symbol": "ETH/USDT",
+      "signal": "SHORT",
+      "created": 1797023136.772758,
+      "hit": false,
+      "resolved_at": 1797073906.7022433
+    },
+    {
+      "id": "NEAR/USDT|SHORT|1797023136.7727585",
+      "symbol": "NEAR/USDT",
+      "signal": "SHORT",
+      "created": 1797023136.7727585,
+      "hit": false,
+      "resolved_at": 1797073906.7022433
+    },
+    {
+      "id": "ASTER/USDT|SHORT|1797023136.7727592",
+      "symbol": "ASTER/USDT",
+      "signal": "SHORT",
+      "created": 1797023136.7727592,
+      "hit": true,
+      "resolved_at": 1797073906.7022433
+    },
+    {
+      "id": "UNI/USDT|SHORT|1797023136.7727594",
+      "symbol": "UNI/USDT",
+      "signal": "SHORT",
+      "created": 1797023136.7727594,
+      "hit": false,
+      "resolved_at": 1797073906.7022433
+    },
+    {
+      "id": "SUI/USDT|SHORT|1797023136.7727616",
+      "symbol": "SUI/USDT",
+      "signal": "SHORT",
+      "created": 1797023136.7727616,
+      "hit": false,
+      "resolved_at": 1797073906.7022433
+    },
+    {
+      "id": "XRP/USDT|SHORT|1797023136.772762",
+      "symbol": "XRP/USDT",
+      "signal": "SHORT",
+      "created": 1797023136.772762,
+      "hit": false,
+      "resolved_at": 1797073906.7022433
+    },
+    {
+      "id": "SOL/USDT|SHORT|1797023136.7727625",
+      "symbol": "SOL/USDT",
+      "signal": "SHORT",
+      "created": 1797023136.7727625,
+      "hit": false,
+      "resolved_at": 1797073906.7022433
     }
   ]
 }
