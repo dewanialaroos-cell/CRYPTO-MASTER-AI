@@ -2,32 +2,32 @@
   "version": 1,
   "pending": [
     {
-      "symbol": "ELSA/USDT",
+      "symbol": "OKB/USDT",
       "signal": "LONG",
-      "entry": 0.11443,
-      "created": 1797073906.7034776
+      "entry": 87.71,
+      "created": 1797130729.5668833
     },
     {
-      "symbol": "PONS/USDT",
+      "symbol": "PIEVERSE/USDT",
       "signal": "LONG",
-      "entry": 0.13526,
-      "created": 1797073906.7034786
+      "entry": 4.57,
+      "created": 1797130729.5668843
     },
     {
       "symbol": "VERITY/USDT",
       "signal": "SHORT",
-      "entry": 0.0596,
-      "created": 1797073906.7034788
+      "entry": 0.0463,
+      "created": 1797130729.5668848
     },
     {
       "symbol": "NEAR/USDT",
       "signal": "SHORT",
-      "entry": 2.55,
-      "created": 1797073906.7034793
+      "entry": 2.504,
+      "created": 1797130729.5668857
     }
   ],
-  "total": 3299,
-  "hits": 1525,
+  "total": 3303,
+  "hits": 1528,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -10292,6 +10292,38 @@
       "created": 1797023136.7727625,
       "hit": false,
       "resolved_at": 1797073906.7022433
+    },
+    {
+      "id": "ELSA/USDT|LONG|1797073906.7034776",
+      "symbol": "ELSA/USDT",
+      "signal": "LONG",
+      "created": 1797073906.7034776,
+      "hit": false,
+      "resolved_at": 1797130729.5659957
+    },
+    {
+      "id": "PONS/USDT|LONG|1797073906.7034786",
+      "symbol": "PONS/USDT",
+      "signal": "LONG",
+      "created": 1797073906.7034786,
+      "hit": true,
+      "resolved_at": 1797130729.5659957
+    },
+    {
+      "id": "VERITY/USDT|SHORT|1797073906.7034788",
+      "symbol": "VERITY/USDT",
+      "signal": "SHORT",
+      "created": 1797073906.7034788,
+      "hit": true,
+      "resolved_at": 1797130729.5659957
+    },
+    {
+      "id": "NEAR/USDT|SHORT|1797073906.7034793",
+      "symbol": "NEAR/USDT",
+      "signal": "SHORT",
+      "created": 1797073906.7034793,
+      "hit": true,
+      "resolved_at": 1797130729.5659957
     }
   ]
 }
