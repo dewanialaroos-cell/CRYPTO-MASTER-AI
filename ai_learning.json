@@ -2,32 +2,38 @@
   "version": 1,
   "pending": [
     {
-      "symbol": "OKB/USDT",
+      "symbol": "EDEN/USDT",
       "signal": "LONG",
-      "entry": 87.71,
-      "created": 1797130729.5668833
+      "entry": 0.1277,
+      "created": 1797182715.6353788
     },
     {
       "symbol": "PIEVERSE/USDT",
       "signal": "LONG",
-      "entry": 4.57,
-      "created": 1797130729.5668843
+      "entry": 4.8955,
+      "created": 1797182715.6353803
     },
     {
-      "symbol": "VERITY/USDT",
+      "symbol": "ELSA/USDT",
+      "signal": "LONG",
+      "entry": 0.11302,
+      "created": 1797182715.6353807
+    },
+    {
+      "symbol": "ZEC/USDT",
       "signal": "SHORT",
-      "entry": 0.0463,
-      "created": 1797130729.5668848
+      "entry": 720.74,
+      "created": 1797182715.6353812
     },
     {
       "symbol": "NEAR/USDT",
       "signal": "SHORT",
-      "entry": 2.504,
-      "created": 1797130729.5668857
+      "entry": 2.503,
+      "created": 1797182715.6353817
     }
   ],
-  "total": 3303,
-  "hits": 1528,
+  "total": 3306,
+  "hits": 1529,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -10324,6 +10330,30 @@
       "created": 1797073906.7034793,
       "hit": true,
       "resolved_at": 1797130729.5659957
+    },
+    {
+      "id": "OKB/USDT|LONG|1797130729.5668833",
+      "symbol": "OKB/USDT",
+      "signal": "LONG",
+      "created": 1797130729.5668833,
+      "hit": false,
+      "resolved_at": 1797182715.6344552
+    },
+    {
+      "id": "PIEVERSE/USDT|LONG|1797130729.5668843",
+      "symbol": "PIEVERSE/USDT",
+      "signal": "LONG",
+      "created": 1797130729.5668843,
+      "hit": true,
+      "resolved_at": 1797182715.6344552
+    },
+    {
+      "id": "NEAR/USDT|SHORT|1797130729.5668857",
+      "symbol": "NEAR/USDT",
+      "signal": "SHORT",
+      "created": 1797130729.5668857,
+      "hit": false,
+      "resolved_at": 1797182715.6344552
     }
   ]
 }
