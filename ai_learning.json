@@ -2,38 +2,44 @@
   "version": 1,
   "pending": [
     {
-      "symbol": "EDEN/USDT",
-      "signal": "LONG",
-      "entry": 0.1277,
-      "created": 1797182715.6353788
+      "symbol": "MTX/USDT",
+      "signal": "SHORT",
+      "entry": 0.5224,
+      "created": 1797232218.12915
     },
     {
       "symbol": "PIEVERSE/USDT",
       "signal": "LONG",
-      "entry": 4.8955,
-      "created": 1797182715.6353803
+      "entry": 4.9748,
+      "created": 1797232218.1291516
+    },
+    {
+      "symbol": "EDEN/USDT",
+      "signal": "LONG",
+      "entry": 0.1352,
+      "created": 1797232218.1291523
+    },
+    {
+      "symbol": "PWT/USDT",
+      "signal": "SHORT",
+      "entry": 0.0716,
+      "created": 1797232218.129153
     },
     {
       "symbol": "ELSA/USDT",
       "signal": "LONG",
-      "entry": 0.11302,
-      "created": 1797182715.6353807
+      "entry": 0.11633,
+      "created": 1797232218.1291537
     },
     {
       "symbol": "ZEC/USDT",
       "signal": "SHORT",
-      "entry": 720.74,
-      "created": 1797182715.6353812
-    },
-    {
-      "symbol": "NEAR/USDT",
-      "signal": "SHORT",
-      "entry": 2.503,
-      "created": 1797182715.6353817
+      "entry": 718.27,
+      "created": 1797232218.129155
     }
   ],
-  "total": 3306,
-  "hits": 1529,
+  "total": 3311,
+  "hits": 1533,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -10354,6 +10360,46 @@
       "created": 1797130729.5668857,
       "hit": false,
       "resolved_at": 1797182715.6344552
+    },
+    {
+      "id": "EDEN/USDT|LONG|1797182715.6353788",
+      "symbol": "EDEN/USDT",
+      "signal": "LONG",
+      "created": 1797182715.6353788,
+      "hit": true,
+      "resolved_at": 1797232218.1278203
+    },
+    {
+      "id": "PIEVERSE/USDT|LONG|1797182715.6353803",
+      "symbol": "PIEVERSE/USDT",
+      "signal": "LONG",
+      "created": 1797182715.6353803,
+      "hit": true,
+      "resolved_at": 1797232218.1278203
+    },
+    {
+      "id": "ELSA/USDT|LONG|1797182715.6353807",
+      "symbol": "ELSA/USDT",
+      "signal": "LONG",
+      "created": 1797182715.6353807,
+      "hit": true,
+      "resolved_at": 1797232218.1278203
+    },
+    {
+      "id": "ZEC/USDT|SHORT|1797182715.6353812",
+      "symbol": "ZEC/USDT",
+      "signal": "SHORT",
+      "created": 1797182715.6353812,
+      "hit": true,
+      "resolved_at": 1797232218.1278203
+    },
+    {
+      "id": "NEAR/USDT|SHORT|1797182715.6353817",
+      "symbol": "NEAR/USDT",
+      "signal": "SHORT",
+      "created": 1797182715.6353817,
+      "hit": false,
+      "resolved_at": 1797232218.1278203
     }
   ]
 }
