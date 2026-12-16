@@ -2,68 +2,74 @@
   "version": 1,
   "pending": [
     {
-      "symbol": "NEAR/USDT",
-      "signal": "SHORT",
-      "entry": 2.237,
-      "created": 1797420370.2425575
-    },
-    {
-      "symbol": "XRP/USDT",
-      "signal": "SHORT",
-      "entry": 0.7378,
-      "created": 1797420370.2425587
-    },
-    {
-      "symbol": "ETH/USDT",
-      "signal": "SHORT",
-      "entry": 1375.84,
-      "created": 1797420370.2425594
-    },
-    {
-      "symbol": "DOGE/USDT",
-      "signal": "SHORT",
-      "entry": 0.04369,
-      "created": 1797420370.24256
-    },
-    {
-      "symbol": "SUI/USDT",
-      "signal": "SHORT",
-      "entry": 0.5254,
-      "created": 1797420370.2425606
-    },
-    {
-      "symbol": "BNB/USDT",
-      "signal": "SHORT",
-      "entry": 428.44,
-      "created": 1797420370.2425613
-    },
-    {
       "symbol": "SEI/USDT",
       "signal": "SHORT",
       "entry": 0.02874,
       "created": 1797420370.2425616
     },
     {
-      "symbol": "SOL/USDT",
+      "symbol": "DOT/USDT",
       "signal": "SHORT",
-      "entry": 55.38,
-      "created": 1797420370.2425632
+      "entry": 0.5294,
+      "created": 1797452794.046334
     },
     {
-      "symbol": "KCS/USDT",
+      "symbol": "BNB/USDT",
       "signal": "SHORT",
-      "entry": 2.827,
-      "created": 1797420370.2425644
+      "entry": 426.08,
+      "created": 1797452794.0463352
+    },
+    {
+      "symbol": "XRP/USDT",
+      "signal": "SHORT",
+      "entry": 0.7307,
+      "created": 1797452794.0463357
+    },
+    {
+      "symbol": "ASTER/USDT",
+      "signal": "SHORT",
+      "entry": 0.3845,
+      "created": 1797452794.0463362
+    },
+    {
+      "symbol": "DOGE/USDT",
+      "signal": "SHORT",
+      "entry": 0.04355,
+      "created": 1797452794.0463364
+    },
+    {
+      "symbol": "XMSTR/USDT",
+      "signal": "SHORT",
+      "entry": 53.89,
+      "created": 1797452794.0463371
+    },
+    {
+      "symbol": "ETH/USDT",
+      "signal": "SHORT",
+      "entry": 1352.61,
+      "created": 1797452794.0463374
     },
     {
       "symbol": "BTC/USDT",
       "signal": "SHORT",
-      "entry": 43980.2,
-      "created": 1797420370.2425652
+      "entry": 43784.6,
+      "created": 1797452794.0463486
+    },
+    {
+      "symbol": "SUI/USDT",
+      "signal": "SHORT",
+      "entry": 0.5264,
+      "created": 1797452794.0463495
+    },
+    {
+      "symbol": "LINK/USDT",
+      "signal": "SHORT",
+      "entry": 6.875,
+      "created": 1797452794.0463498
     }
   ],
-  "total": 3336,
-  "hits": 1547,
+  "total": 3345,
+  "hits": 1555,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -10624,6 +10630,78 @@
       "created": 1797378855.786193,
       "hit": true,
       "resolved_at": 1797420370.2410731
+    },
+    {
+      "id": "NEAR/USDT|SHORT|1797420370.2425575",
+      "symbol": "NEAR/USDT",
+      "signal": "SHORT",
+      "created": 1797420370.2425575,
+      "hit": true,
+      "resolved_at": 1797452794.0449166
+    },
+    {
+      "id": "XRP/USDT|SHORT|1797420370.2425587",
+      "symbol": "XRP/USDT",
+      "signal": "SHORT",
+      "created": 1797420370.2425587,
+      "hit": true,
+      "resolved_at": 1797452794.0449166
+    },
+    {
+      "id": "ETH/USDT|SHORT|1797420370.2425594",
+      "symbol": "ETH/USDT",
+      "signal": "SHORT",
+      "created": 1797420370.2425594,
+      "hit": true,
+      "resolved_at": 1797452794.0449166
+    },
+    {
+      "id": "DOGE/USDT|SHORT|1797420370.24256",
+      "symbol": "DOGE/USDT",
+      "signal": "SHORT",
+      "created": 1797420370.24256,
+      "hit": true,
+      "resolved_at": 1797452794.0449166
+    },
+    {
+      "id": "SUI/USDT|SHORT|1797420370.2425606",
+      "symbol": "SUI/USDT",
+      "signal": "SHORT",
+      "created": 1797420370.2425606,
+      "hit": false,
+      "resolved_at": 1797452794.0449166
+    },
+    {
+      "id": "BNB/USDT|SHORT|1797420370.2425613",
+      "symbol": "BNB/USDT",
+      "signal": "SHORT",
+      "created": 1797420370.2425613,
+      "hit": true,
+      "resolved_at": 1797452794.0449166
+    },
+    {
+      "id": "SOL/USDT|SHORT|1797420370.2425632",
+      "symbol": "SOL/USDT",
+      "signal": "SHORT",
+      "created": 1797420370.2425632,
+      "hit": true,
+      "resolved_at": 1797452794.0449166
+    },
+    {
+      "id": "KCS/USDT|SHORT|1797420370.2425644",
+      "symbol": "KCS/USDT",
+      "signal": "SHORT",
+      "created": 1797420370.2425644,
+      "hit": true,
+      "resolved_at": 1797452794.0449166
+    },
+    {
+      "id": "BTC/USDT|SHORT|1797420370.2425652",
+      "symbol": "BTC/USDT",
+      "signal": "SHORT",
+      "created": 1797420370.2425652,
+      "hit": true,
+      "resolved_at": 1797452794.0449166
     }
   ]
 }
