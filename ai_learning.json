@@ -1,14 +1,7 @@
 {
   "version": 1,
-  "pending": [
-    {
-      "symbol": "DOT/USDT",
-      "signal": "SHORT",
-      "entry": 0.5329,
-      "created": 1797471338.5487862
-    }
-  ],
-  "total": 3355,
+  "pending": [],
+  "total": 3356,
   "hits": 1555,
   "resolved": [
     {
@@ -10722,6 +10715,14 @@
       "created": 1797452794.0463498,
       "hit": false,
       "resolved_at": 1797471338.5469491
+    },
+    {
+      "id": "DOT/USDT|SHORT|1797471338.5487862",
+      "symbol": "DOT/USDT",
+      "signal": "SHORT",
+      "created": 1797471338.5487862,
+      "hit": false,
+      "resolved_at": 1797493770.7961257
     }
   ]
 }
