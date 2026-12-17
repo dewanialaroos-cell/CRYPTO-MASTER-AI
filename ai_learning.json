@@ -30,6 +30,12 @@
       "signal": "LONG",
       "entry": 164.41,
       "created": 1797536412.7410257
+    },
+    {
+      "symbol": "NEAR/USDT",
+      "signal": "SHORT",
+      "entry": 2.294,
+      "created": 1797548901.0247324
     }
   ],
   "total": 3363,
