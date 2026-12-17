@@ -4,48 +4,36 @@
     {
       "symbol": "ELSA/USDT",
       "signal": "LONG",
-      "entry": 0.11252,
-      "created": 1797519488.2181733
-    },
-    {
-      "symbol": "ENA/USDT",
-      "signal": "LONG",
-      "entry": 0.11779,
-      "created": 1797519488.2181742
-    },
-    {
-      "symbol": "DOT/USDT",
-      "signal": "LONG",
-      "entry": 0.5846,
-      "created": 1797519488.2181745
+      "entry": 0.11524,
+      "created": 1797536412.7410235
     },
     {
       "symbol": "LTC/USDT",
       "signal": "LONG",
-      "entry": 41.08,
-      "created": 1797519488.218175
+      "entry": 41.67,
+      "created": 1797536412.7410245
     },
     {
-      "symbol": "AVAX/USDT",
+      "symbol": "PEPE/USDT",
       "signal": "LONG",
-      "entry": 6.008,
-      "created": 1797519488.2181752
+      "entry": 3.9195e-06,
+      "created": 1797536412.741025
     },
     {
-      "symbol": "WLD/USDT",
+      "symbol": "ENA/USDT",
       "signal": "LONG",
-      "entry": 0.227,
-      "created": 1797519488.2181756
+      "entry": 0.1185,
+      "created": 1797536412.7410252
     },
     {
       "symbol": "TAO/USDT",
       "signal": "LONG",
-      "entry": 162.19,
-      "created": 1797519488.218176
+      "entry": 164.41,
+      "created": 1797536412.7410257
     }
   ],
-  "total": 3356,
-  "hits": 1555,
+  "total": 3363,
+  "hits": 1561,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -10766,6 +10754,62 @@
       "created": 1797471338.5487862,
       "hit": false,
       "resolved_at": 1797493770.7961257
+    },
+    {
+      "id": "ELSA/USDT|LONG|1797519488.2181733",
+      "symbol": "ELSA/USDT",
+      "signal": "LONG",
+      "created": 1797519488.2181733,
+      "hit": true,
+      "resolved_at": 1797536412.7397962
+    },
+    {
+      "id": "ENA/USDT|LONG|1797519488.2181742",
+      "symbol": "ENA/USDT",
+      "signal": "LONG",
+      "created": 1797519488.2181742,
+      "hit": true,
+      "resolved_at": 1797536412.7397962
+    },
+    {
+      "id": "DOT/USDT|LONG|1797519488.2181745",
+      "symbol": "DOT/USDT",
+      "signal": "LONG",
+      "created": 1797519488.2181745,
+      "hit": false,
+      "resolved_at": 1797536412.7397962
+    },
+    {
+      "id": "LTC/USDT|LONG|1797519488.218175",
+      "symbol": "LTC/USDT",
+      "signal": "LONG",
+      "created": 1797519488.218175,
+      "hit": true,
+      "resolved_at": 1797536412.7397962
+    },
+    {
+      "id": "AVAX/USDT|LONG|1797519488.2181752",
+      "symbol": "AVAX/USDT",
+      "signal": "LONG",
+      "created": 1797519488.2181752,
+      "hit": true,
+      "resolved_at": 1797536412.7397962
+    },
+    {
+      "id": "WLD/USDT|LONG|1797519488.2181756",
+      "symbol": "WLD/USDT",
+      "signal": "LONG",
+      "created": 1797519488.2181756,
+      "hit": true,
+      "resolved_at": 1797536412.7397962
+    },
+    {
+      "id": "TAO/USDT|LONG|1797519488.218176",
+      "symbol": "TAO/USDT",
+      "signal": "LONG",
+      "created": 1797519488.218176,
+      "hit": true,
+      "resolved_at": 1797536412.7397962
     }
   ]
 }
