@@ -1,6 +1,49 @@
 {
   "version": 1,
-  "pending": [],
+  "pending": [
+    {
+      "symbol": "ELSA/USDT",
+      "signal": "LONG",
+      "entry": 0.11252,
+      "created": 1797519488.2181733
+    },
+    {
+      "symbol": "ENA/USDT",
+      "signal": "LONG",
+      "entry": 0.11779,
+      "created": 1797519488.2181742
+    },
+    {
+      "symbol": "DOT/USDT",
+      "signal": "LONG",
+      "entry": 0.5846,
+      "created": 1797519488.2181745
+    },
+    {
+      "symbol": "LTC/USDT",
+      "signal": "LONG",
+      "entry": 41.08,
+      "created": 1797519488.218175
+    },
+    {
+      "symbol": "AVAX/USDT",
+      "signal": "LONG",
+      "entry": 6.008,
+      "created": 1797519488.2181752
+    },
+    {
+      "symbol": "WLD/USDT",
+      "signal": "LONG",
+      "entry": 0.227,
+      "created": 1797519488.2181756
+    },
+    {
+      "symbol": "TAO/USDT",
+      "signal": "LONG",
+      "entry": 162.19,
+      "created": 1797519488.218176
+    }
+  ],
   "total": 3356,
   "hits": 1555,
   "resolved": [
