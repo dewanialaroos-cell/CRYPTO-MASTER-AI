@@ -2,13 +2,19 @@
   "version": 1,
   "pending": [
     {
-      "symbol": "XLM/USDT",
-      "signal": "SHORT",
-      "entry": 0.11642,
-      "created": 1797607471.4115143
+      "symbol": "PEPE/USDT",
+      "signal": "LONG",
+      "entry": 3.9146e-06,
+      "created": 1797636833.3406367
+    },
+    {
+      "symbol": "ENA/USDT",
+      "signal": "LONG",
+      "entry": 0.12005,
+      "created": 1797636833.340638
     }
   ],
-  "total": 3384,
+  "total": 3385,
   "hits": 1568,
   "resolved": [
     {
@@ -10954,6 +10960,14 @@
       "created": 1797583267.3549933,
       "hit": true,
       "resolved_at": 1797607471.409703
+    },
+    {
+      "id": "XLM/USDT|SHORT|1797607471.4115143",
+      "symbol": "XLM/USDT",
+      "signal": "SHORT",
+      "created": 1797607471.4115143,
+      "hit": false,
+      "resolved_at": 1797636833.3398855
     }
   ]
 }
