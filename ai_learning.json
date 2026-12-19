@@ -12,6 +12,30 @@
       "signal": "LONG",
       "entry": 0.12005,
       "created": 1797636833.340638
+    },
+    {
+      "symbol": "LTC/USDT",
+      "signal": "LONG",
+      "entry": 42.58,
+      "created": 1797648255.5893793
+    },
+    {
+      "symbol": "TAO/USDT",
+      "signal": "LONG",
+      "entry": 169.74,
+      "created": 1797648255.5893805
+    },
+    {
+      "symbol": "LINK/USDT",
+      "signal": "LONG",
+      "entry": 8.022,
+      "created": 1797648255.5893812
+    },
+    {
+      "symbol": "WIF/USDT",
+      "signal": "LONG",
+      "entry": 0.1209,
+      "created": 1797648255.589382
     }
   ],
   "total": 3385,
