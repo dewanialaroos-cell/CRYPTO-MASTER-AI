@@ -2,43 +2,31 @@
   "version": 1,
   "pending": [
     {
-      "symbol": "SUI/USDT",
-      "signal": "LONG",
-      "entry": 0.6213,
-      "created": 1797669709.0873346
-    },
-    {
-      "symbol": "TRUMP/USDT",
-      "signal": "LONG",
-      "entry": 0.7983,
-      "created": 1797669709.0873363
-    },
-    {
-      "symbol": "HYPE/USDT",
-      "signal": "LONG",
-      "entry": 66.498,
-      "created": 1797669709.087337
-    },
-    {
-      "symbol": "LTC/USDT",
-      "signal": "LONG",
-      "entry": 43.56,
-      "created": 1797669709.0873375
-    },
-    {
       "symbol": "ELSA/USDT",
       "signal": "LONG",
       "entry": 0.10665,
       "created": 1797669709.0873377
     },
     {
-      "symbol": "PEPE/USDT",
+      "symbol": "HYPE/USDT",
       "signal": "LONG",
-      "entry": 4.264e-06,
-      "created": 1797669709.087338
+      "entry": 66.071,
+      "created": 1797691456.7135572
+    },
+    {
+      "symbol": "MMT/USDT",
+      "signal": "LONG",
+      "entry": 0.2116,
+      "created": 1797691456.7135584
+    },
+    {
+      "symbol": "ENA/USDT",
+      "signal": "LONG",
+      "entry": 0.1248,
+      "created": 1797691456.7135594
     }
   ],
-  "total": 3391,
+  "total": 3396,
   "hits": 1573,
   "resolved": [
     {
@@ -11040,6 +11028,46 @@
       "created": 1797648255.589382,
       "hit": true,
       "resolved_at": 1797669709.0862298
+    },
+    {
+      "id": "SUI/USDT|LONG|1797669709.0873346",
+      "symbol": "SUI/USDT",
+      "signal": "LONG",
+      "created": 1797669709.0873346,
+      "hit": false,
+      "resolved_at": 1797691456.7120445
+    },
+    {
+      "id": "TRUMP/USDT|LONG|1797669709.0873363",
+      "symbol": "TRUMP/USDT",
+      "signal": "LONG",
+      "created": 1797669709.0873363,
+      "hit": false,
+      "resolved_at": 1797691456.7120445
+    },
+    {
+      "id": "HYPE/USDT|LONG|1797669709.087337",
+      "symbol": "HYPE/USDT",
+      "signal": "LONG",
+      "created": 1797669709.087337,
+      "hit": false,
+      "resolved_at": 1797691456.7120445
+    },
+    {
+      "id": "LTC/USDT|LONG|1797669709.0873375",
+      "symbol": "LTC/USDT",
+      "signal": "LONG",
+      "created": 1797669709.0873375,
+      "hit": false,
+      "resolved_at": 1797691456.7120445
+    },
+    {
+      "id": "PEPE/USDT|LONG|1797669709.087338",
+      "symbol": "PEPE/USDT",
+      "signal": "LONG",
+      "created": 1797669709.087338,
+      "hit": false,
+      "resolved_at": 1797691456.7120445
     }
   ]
 }
