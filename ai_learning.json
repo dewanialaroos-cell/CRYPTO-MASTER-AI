@@ -2,18 +2,6 @@
   "version": 1,
   "pending": [
     {
-      "symbol": "LTC/USDT",
-      "signal": "LONG",
-      "entry": 43.19,
-      "created": 1797706518.288091
-    },
-    {
-      "symbol": "ENA/USDT",
-      "signal": "LONG",
-      "entry": 0.12675,
-      "created": 1797706518.2880921
-    },
-    {
       "symbol": "TAO/USDT",
       "signal": "LONG",
       "entry": 178.67,
@@ -42,10 +30,16 @@
       "signal": "LONG",
       "entry": 6.144,
       "created": 1797717485.805801
+    },
+    {
+      "symbol": "PIEVERSE/USDT",
+      "signal": "SHORT",
+      "entry": 3.5643,
+      "created": 1797727270.3568952
     }
   ],
-  "total": 3399,
-  "hits": 1574,
+  "total": 3401,
+  "hits": 1576,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -11110,6 +11104,22 @@
       "created": 1797691456.7135594,
       "hit": true,
       "resolved_at": 1797706518.2870343
+    },
+    {
+      "id": "LTC/USDT|LONG|1797706518.288091",
+      "symbol": "LTC/USDT",
+      "signal": "LONG",
+      "created": 1797706518.288091,
+      "hit": true,
+      "resolved_at": 1797727270.356154
+    },
+    {
+      "id": "ENA/USDT|LONG|1797706518.2880921",
+      "symbol": "ENA/USDT",
+      "signal": "LONG",
+      "created": 1797706518.2880921,
+      "hit": true,
+      "resolved_at": 1797727270.356154
     }
   ]
 }
