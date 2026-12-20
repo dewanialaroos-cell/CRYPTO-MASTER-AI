@@ -2,14 +2,32 @@
   "version": 1,
   "pending": [
     {
+      "symbol": "LTC/USDT",
+      "signal": "LONG",
+      "entry": 43.8,
+      "created": 1797783283.1398003
+    },
+    {
       "symbol": "STRK/USDT",
       "signal": "LONG",
-      "entry": 0.0503,
-      "created": 1797765317.5990953
+      "entry": 0.05052,
+      "created": 1797783283.1398015
+    },
+    {
+      "symbol": "NEAR/USDT",
+      "signal": "SHORT",
+      "entry": 2.317,
+      "created": 1797783283.1398022
+    },
+    {
+      "symbol": "TRUMP/USDT",
+      "signal": "SHORT",
+      "entry": 0.7496,
+      "created": 1797783283.1398027
     }
   ],
-  "total": 3406,
-  "hits": 1576,
+  "total": 3407,
+  "hits": 1577,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -11130,6 +11148,14 @@
       "created": 1797727270.3568952,
       "hit": false,
       "resolved_at": 1797745389.6014602
+    },
+    {
+      "id": "STRK/USDT|LONG|1797765317.5990953",
+      "symbol": "STRK/USDT",
+      "signal": "LONG",
+      "created": 1797765317.5990953,
+      "hit": true,
+      "resolved_at": 1797783283.139057
     }
   ]
 }
