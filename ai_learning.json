@@ -24,6 +24,30 @@
       "signal": "SHORT",
       "entry": 0.7496,
       "created": 1797783283.1398027
+    },
+    {
+      "symbol": "HYPE/USDT",
+      "signal": "LONG",
+      "entry": 67.857,
+      "created": 1797797424.9431765
+    },
+    {
+      "symbol": "LINK/USDT",
+      "signal": "LONG",
+      "entry": 7.971,
+      "created": 1797797424.9431787
+    },
+    {
+      "symbol": "TAO/USDT",
+      "signal": "LONG",
+      "entry": 173.2,
+      "created": 1797797424.94318
+    },
+    {
+      "symbol": "STRN/USDT",
+      "signal": "SHORT",
+      "entry": 0.05812,
+      "created": 1797797424.943181
     }
   ],
   "total": 3407,
