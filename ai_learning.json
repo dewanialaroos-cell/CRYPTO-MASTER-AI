@@ -2,43 +2,13 @@
   "version": 1,
   "pending": [
     {
-      "symbol": "TAO/USDT",
-      "signal": "LONG",
-      "entry": 178.67,
-      "created": 1797717485.8057976
-    },
-    {
-      "symbol": "PEPE/USDT",
-      "signal": "LONG",
-      "entry": 4.166e-06,
-      "created": 1797717485.805799
-    },
-    {
       "symbol": "LINK/USDT",
       "signal": "LONG",
       "entry": 7.917,
       "created": 1797717485.8057997
-    },
-    {
-      "symbol": "HYPE/USDT",
-      "signal": "LONG",
-      "entry": 66.794,
-      "created": 1797717485.8058007
-    },
-    {
-      "symbol": "AVAX/USDT",
-      "signal": "LONG",
-      "entry": 6.144,
-      "created": 1797717485.805801
-    },
-    {
-      "symbol": "PIEVERSE/USDT",
-      "signal": "SHORT",
-      "entry": 3.5643,
-      "created": 1797727270.3568952
     }
   ],
-  "total": 3401,
+  "total": 3406,
   "hits": 1576,
   "resolved": [
     {
@@ -11120,6 +11090,46 @@
       "created": 1797706518.2880921,
       "hit": true,
       "resolved_at": 1797727270.356154
+    },
+    {
+      "id": "TAO/USDT|LONG|1797717485.8057976",
+      "symbol": "TAO/USDT",
+      "signal": "LONG",
+      "created": 1797717485.8057976,
+      "hit": false,
+      "resolved_at": 1797745389.6014602
+    },
+    {
+      "id": "PEPE/USDT|LONG|1797717485.805799",
+      "symbol": "PEPE/USDT",
+      "signal": "LONG",
+      "created": 1797717485.805799,
+      "hit": false,
+      "resolved_at": 1797745389.6014602
+    },
+    {
+      "id": "HYPE/USDT|LONG|1797717485.8058007",
+      "symbol": "HYPE/USDT",
+      "signal": "LONG",
+      "created": 1797717485.8058007,
+      "hit": false,
+      "resolved_at": 1797745389.6014602
+    },
+    {
+      "id": "AVAX/USDT|LONG|1797717485.805801",
+      "symbol": "AVAX/USDT",
+      "signal": "LONG",
+      "created": 1797717485.805801,
+      "hit": false,
+      "resolved_at": 1797745389.6014602
+    },
+    {
+      "id": "PIEVERSE/USDT|SHORT|1797727270.3568952",
+      "symbol": "PIEVERSE/USDT",
+      "signal": "SHORT",
+      "created": 1797727270.3568952,
+      "hit": false,
+      "resolved_at": 1797745389.6014602
     }
   ]
 }
