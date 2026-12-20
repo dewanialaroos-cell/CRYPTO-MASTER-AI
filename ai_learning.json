@@ -2,30 +2,6 @@
   "version": 1,
   "pending": [
     {
-      "symbol": "LTC/USDT",
-      "signal": "LONG",
-      "entry": 43.8,
-      "created": 1797783283.1398003
-    },
-    {
-      "symbol": "STRK/USDT",
-      "signal": "LONG",
-      "entry": 0.05052,
-      "created": 1797783283.1398015
-    },
-    {
-      "symbol": "NEAR/USDT",
-      "signal": "SHORT",
-      "entry": 2.317,
-      "created": 1797783283.1398022
-    },
-    {
-      "symbol": "TRUMP/USDT",
-      "signal": "SHORT",
-      "entry": 0.7496,
-      "created": 1797783283.1398027
-    },
-    {
       "symbol": "HYPE/USDT",
       "signal": "LONG",
       "entry": 67.857,
@@ -48,10 +24,22 @@
       "signal": "SHORT",
       "entry": 0.05812,
       "created": 1797797424.943181
+    },
+    {
+      "symbol": "STRK/USDT",
+      "signal": "LONG",
+      "entry": 0.05344,
+      "created": 1797809843.7715647
+    },
+    {
+      "symbol": "TRUMP/USDT",
+      "signal": "SHORT",
+      "entry": 0.7422,
+      "created": 1797809843.7715664
     }
   ],
-  "total": 3407,
-  "hits": 1577,
+  "total": 3411,
+  "hits": 1580,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -11180,6 +11168,38 @@
       "created": 1797765317.5990953,
       "hit": true,
       "resolved_at": 1797783283.139057
+    },
+    {
+      "id": "LTC/USDT|LONG|1797783283.1398003",
+      "symbol": "LTC/USDT",
+      "signal": "LONG",
+      "created": 1797783283.1398003,
+      "hit": false,
+      "resolved_at": 1797809843.7705991
+    },
+    {
+      "id": "STRK/USDT|LONG|1797783283.1398015",
+      "symbol": "STRK/USDT",
+      "signal": "LONG",
+      "created": 1797783283.1398015,
+      "hit": true,
+      "resolved_at": 1797809843.7705991
+    },
+    {
+      "id": "NEAR/USDT|SHORT|1797783283.1398022",
+      "symbol": "NEAR/USDT",
+      "signal": "SHORT",
+      "created": 1797783283.1398022,
+      "hit": true,
+      "resolved_at": 1797809843.7705991
+    },
+    {
+      "id": "TRUMP/USDT|SHORT|1797783283.1398027",
+      "symbol": "TRUMP/USDT",
+      "signal": "SHORT",
+      "created": 1797783283.1398027,
+      "hit": true,
+      "resolved_at": 1797809843.7705991
     }
   ]
 }
