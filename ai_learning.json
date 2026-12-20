@@ -2,10 +2,10 @@
   "version": 1,
   "pending": [
     {
-      "symbol": "LINK/USDT",
+      "symbol": "STRK/USDT",
       "signal": "LONG",
-      "entry": 7.917,
-      "created": 1797717485.8057997
+      "entry": 0.0503,
+      "created": 1797765317.5990953
     }
   ],
   "total": 3406,
