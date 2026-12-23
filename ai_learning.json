@@ -2,26 +2,32 @@
   "version": 1,
   "pending": [
     {
-      "symbol": "SKYAI/USDT",
-      "signal": "LONG",
-      "entry": 0.12863,
-      "created": 1797990530.0275447
-    },
-    {
       "symbol": "STRK/USDT",
       "signal": "LONG",
-      "entry": 0.05586,
-      "created": 1798014744.0333247
+      "entry": 0.05525,
+      "created": 1798041731.00463
     },
     {
-      "symbol": "AVAX/USDT",
+      "symbol": "KCS/USDT",
       "signal": "SHORT",
-      "entry": 5.711,
-      "created": 1798014744.033326
+      "entry": 2.487,
+      "created": 1798041731.004631
+    },
+    {
+      "symbol": "HYPE/USDT",
+      "signal": "LONG",
+      "entry": 66.515,
+      "created": 1798041731.0046313
+    },
+    {
+      "symbol": "ENA/USDT",
+      "signal": "LONG",
+      "entry": 0.12247,
+      "created": 1798041731.0046315
     }
   ],
-  "total": 3486,
-  "hits": 1614,
+  "total": 3488,
+  "hits": 1615,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -11782,6 +11788,22 @@
       "created": 1797990530.0275483,
       "hit": true,
       "resolved_at": 1798014744.032226
+    },
+    {
+      "id": "STRK/USDT|LONG|1798014744.0333247",
+      "symbol": "STRK/USDT",
+      "signal": "LONG",
+      "created": 1798014744.0333247,
+      "hit": false,
+      "resolved_at": 1798041731.003923
+    },
+    {
+      "id": "AVAX/USDT|SHORT|1798014744.033326",
+      "symbol": "AVAX/USDT",
+      "signal": "SHORT",
+      "created": 1798014744.033326,
+      "hit": true,
+      "resolved_at": 1798041731.003923
     }
   ]
 }
