@@ -2,68 +2,38 @@
   "version": 1,
   "pending": [
     {
-      "symbol": "HYPE/USDT",
+      "symbol": "SKYAI/USDT",
       "signal": "LONG",
-      "entry": 68.705,
-      "created": 1797975192.471711
-    },
-    {
-      "symbol": "LTC/USDT",
-      "signal": "LONG",
-      "entry": 43.66,
-      "created": 1797975192.4717116
-    },
-    {
-      "symbol": "TAO/USDT",
-      "signal": "LONG",
-      "entry": 171.2,
-      "created": 1797975192.4717124
+      "entry": 0.12863,
+      "created": 1797990530.0275447
     },
     {
       "symbol": "STRK/USDT",
       "signal": "LONG",
-      "entry": 0.05302,
-      "created": 1797975192.4717126
+      "entry": 0.05478,
+      "created": 1797990530.0275464
     },
     {
-      "symbol": "UNI/USDT",
-      "signal": "LONG",
-      "entry": 4.417,
-      "created": 1797975192.4717128
+      "symbol": "SUI/USDT",
+      "signal": "SHORT",
+      "entry": 0.5624,
+      "created": 1797990530.0275471
     },
     {
-      "symbol": "SKYAI/USDT",
-      "signal": "LONG",
-      "entry": 0.13354,
-      "created": 1797975192.4717133
+      "symbol": "NEAR/USDT",
+      "signal": "SHORT",
+      "entry": 2.169,
+      "created": 1797990530.0275478
     },
     {
-      "symbol": "DOGE/USDT",
-      "signal": "LONG",
-      "entry": 0.05118,
-      "created": 1797975192.4717135
-    },
-    {
-      "symbol": "PEPE/USDT",
-      "signal": "LONG",
-      "entry": 4.0622e-06,
-      "created": 1797975192.4717147
-    },
-    {
-      "symbol": "ETH/USDT",
-      "signal": "LONG",
-      "entry": 1542.61,
-      "created": 1797975192.4717157
-    },
-    {
-      "symbol": "BNB/USDT",
-      "signal": "LONG",
-      "entry": 460.6,
-      "created": 1797975192.4717162
+      "symbol": "AVAX/USDT",
+      "signal": "SHORT",
+      "entry": 5.719,
+      "created": 1797990530.0275483
     }
   ],
-  "total": 3472,
-  "hits": 1610,
+  "total": 3482,
+  "hits": 1611,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -11712,6 +11682,86 @@
       "created": 1797956079.0726697,
       "hit": false,
       "resolved_at": 1797975192.4704885
+    },
+    {
+      "id": "HYPE/USDT|LONG|1797975192.471711",
+      "symbol": "HYPE/USDT",
+      "signal": "LONG",
+      "created": 1797975192.471711,
+      "hit": false,
+      "resolved_at": 1797990530.0255156
+    },
+    {
+      "id": "LTC/USDT|LONG|1797975192.4717116",
+      "symbol": "LTC/USDT",
+      "signal": "LONG",
+      "created": 1797975192.4717116,
+      "hit": false,
+      "resolved_at": 1797990530.0255156
+    },
+    {
+      "id": "TAO/USDT|LONG|1797975192.4717124",
+      "symbol": "TAO/USDT",
+      "signal": "LONG",
+      "created": 1797975192.4717124,
+      "hit": false,
+      "resolved_at": 1797990530.0255156
+    },
+    {
+      "id": "STRK/USDT|LONG|1797975192.4717126",
+      "symbol": "STRK/USDT",
+      "signal": "LONG",
+      "created": 1797975192.4717126,
+      "hit": true,
+      "resolved_at": 1797990530.0255156
+    },
+    {
+      "id": "UNI/USDT|LONG|1797975192.4717128",
+      "symbol": "UNI/USDT",
+      "signal": "LONG",
+      "created": 1797975192.4717128,
+      "hit": false,
+      "resolved_at": 1797990530.0255156
+    },
+    {
+      "id": "SKYAI/USDT|LONG|1797975192.4717133",
+      "symbol": "SKYAI/USDT",
+      "signal": "LONG",
+      "created": 1797975192.4717133,
+      "hit": false,
+      "resolved_at": 1797990530.0255156
+    },
+    {
+      "id": "DOGE/USDT|LONG|1797975192.4717135",
+      "symbol": "DOGE/USDT",
+      "signal": "LONG",
+      "created": 1797975192.4717135,
+      "hit": false,
+      "resolved_at": 1797990530.0255156
+    },
+    {
+      "id": "PEPE/USDT|LONG|1797975192.4717147",
+      "symbol": "PEPE/USDT",
+      "signal": "LONG",
+      "created": 1797975192.4717147,
+      "hit": false,
+      "resolved_at": 1797990530.0255156
+    },
+    {
+      "id": "ETH/USDT|LONG|1797975192.4717157",
+      "symbol": "ETH/USDT",
+      "signal": "LONG",
+      "created": 1797975192.4717157,
+      "hit": false,
+      "resolved_at": 1797990530.0255156
+    },
+    {
+      "id": "BNB/USDT|LONG|1797975192.4717162",
+      "symbol": "BNB/USDT",
+      "signal": "LONG",
+      "created": 1797975192.4717162,
+      "hit": false,
+      "resolved_at": 1797990530.0255156
     }
   ]
 }
