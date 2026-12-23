@@ -10,30 +10,18 @@
     {
       "symbol": "STRK/USDT",
       "signal": "LONG",
-      "entry": 0.05478,
-      "created": 1797990530.0275464
-    },
-    {
-      "symbol": "SUI/USDT",
-      "signal": "SHORT",
-      "entry": 0.5624,
-      "created": 1797990530.0275471
-    },
-    {
-      "symbol": "NEAR/USDT",
-      "signal": "SHORT",
-      "entry": 2.169,
-      "created": 1797990530.0275478
+      "entry": 0.05586,
+      "created": 1798014744.0333247
     },
     {
       "symbol": "AVAX/USDT",
       "signal": "SHORT",
-      "entry": 5.719,
-      "created": 1797990530.0275483
+      "entry": 5.711,
+      "created": 1798014744.033326
     }
   ],
-  "total": 3482,
-  "hits": 1611,
+  "total": 3486,
+  "hits": 1614,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -11762,6 +11750,38 @@
       "created": 1797975192.4717162,
       "hit": false,
       "resolved_at": 1797990530.0255156
+    },
+    {
+      "id": "STRK/USDT|LONG|1797990530.0275464",
+      "symbol": "STRK/USDT",
+      "signal": "LONG",
+      "created": 1797990530.0275464,
+      "hit": true,
+      "resolved_at": 1798014744.032226
+    },
+    {
+      "id": "SUI/USDT|SHORT|1797990530.0275471",
+      "symbol": "SUI/USDT",
+      "signal": "SHORT",
+      "created": 1797990530.0275471,
+      "hit": false,
+      "resolved_at": 1798014744.032226
+    },
+    {
+      "id": "NEAR/USDT|SHORT|1797990530.0275478",
+      "symbol": "NEAR/USDT",
+      "signal": "SHORT",
+      "created": 1797990530.0275478,
+      "hit": true,
+      "resolved_at": 1798014744.032226
+    },
+    {
+      "id": "AVAX/USDT|SHORT|1797990530.0275483",
+      "symbol": "AVAX/USDT",
+      "signal": "SHORT",
+      "created": 1797990530.0275483,
+      "hit": true,
+      "resolved_at": 1798014744.032226
     }
   ]
 }
