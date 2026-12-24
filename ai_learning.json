@@ -2,68 +2,38 @@
   "version": 1,
   "pending": [
     {
-      "symbol": "LINK/USDT",
-      "signal": "LONG",
-      "entry": 8.043,
-      "created": 1798126404.5201182
-    },
-    {
       "symbol": "STRK/USDT",
       "signal": "LONG",
-      "entry": 0.06383,
-      "created": 1798126404.5201192
-    },
-    {
-      "symbol": "AVAX/USDT",
-      "signal": "LONG",
-      "entry": 6.095,
-      "created": 1798126404.5201197
-    },
-    {
-      "symbol": "SEI/USDT",
-      "signal": "LONG",
-      "entry": 0.03143,
-      "created": 1798126404.5201204
+      "entry": 0.06472,
+      "created": 1798145662.511671
     },
     {
       "symbol": "HYPE/USDT",
       "signal": "LONG",
-      "entry": 69.302,
-      "created": 1798126404.5201209
+      "entry": 68.847,
+      "created": 1798145662.511672
     },
     {
-      "symbol": "BTC/USDT",
+      "symbol": "LTC/USDT",
       "signal": "LONG",
-      "entry": 49434.9,
-      "created": 1798126404.5201213
+      "entry": 42.44,
+      "created": 1798145662.5116725
     },
     {
-      "symbol": "ETH/USDT",
+      "symbol": "ZEC/USDT",
       "signal": "LONG",
-      "entry": 1587.13,
-      "created": 1798126404.5201216
+      "entry": 756.69,
+      "created": 1798145662.511673
     },
     {
-      "symbol": "DOGE/USDT",
+      "symbol": "TAO/USDT",
       "signal": "LONG",
-      "entry": 0.05101,
-      "created": 1798126404.5201232
-    },
-    {
-      "symbol": "BNB/USDT",
-      "signal": "LONG",
-      "entry": 468.79,
-      "created": 1798126404.520124
-    },
-    {
-      "symbol": "SOL/USDT",
-      "signal": "LONG",
-      "entry": 61.6,
-      "created": 1798126404.5201244
+      "entry": 167.61,
+      "created": 1798145662.5116737
     }
   ],
-  "total": 3513,
-  "hits": 1634,
+  "total": 3523,
+  "hits": 1635,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -12040,6 +12010,86 @@
       "created": 1798099047.7284338,
       "hit": true,
       "resolved_at": 1798126404.5187633
+    },
+    {
+      "id": "LINK/USDT|LONG|1798126404.5201182",
+      "symbol": "LINK/USDT",
+      "signal": "LONG",
+      "created": 1798126404.5201182,
+      "hit": false,
+      "resolved_at": 1798145662.5100677
+    },
+    {
+      "id": "STRK/USDT|LONG|1798126404.5201192",
+      "symbol": "STRK/USDT",
+      "signal": "LONG",
+      "created": 1798126404.5201192,
+      "hit": true,
+      "resolved_at": 1798145662.5100677
+    },
+    {
+      "id": "AVAX/USDT|LONG|1798126404.5201197",
+      "symbol": "AVAX/USDT",
+      "signal": "LONG",
+      "created": 1798126404.5201197,
+      "hit": false,
+      "resolved_at": 1798145662.5100677
+    },
+    {
+      "id": "SEI/USDT|LONG|1798126404.5201204",
+      "symbol": "SEI/USDT",
+      "signal": "LONG",
+      "created": 1798126404.5201204,
+      "hit": false,
+      "resolved_at": 1798145662.5100677
+    },
+    {
+      "id": "HYPE/USDT|LONG|1798126404.5201209",
+      "symbol": "HYPE/USDT",
+      "signal": "LONG",
+      "created": 1798126404.5201209,
+      "hit": false,
+      "resolved_at": 1798145662.5100677
+    },
+    {
+      "id": "BTC/USDT|LONG|1798126404.5201213",
+      "symbol": "BTC/USDT",
+      "signal": "LONG",
+      "created": 1798126404.5201213,
+      "hit": false,
+      "resolved_at": 1798145662.5100677
+    },
+    {
+      "id": "ETH/USDT|LONG|1798126404.5201216",
+      "symbol": "ETH/USDT",
+      "signal": "LONG",
+      "created": 1798126404.5201216,
+      "hit": false,
+      "resolved_at": 1798145662.5100677
+    },
+    {
+      "id": "DOGE/USDT|LONG|1798126404.5201232",
+      "symbol": "DOGE/USDT",
+      "signal": "LONG",
+      "created": 1798126404.5201232,
+      "hit": false,
+      "resolved_at": 1798145662.5100677
+    },
+    {
+      "id": "BNB/USDT|LONG|1798126404.520124",
+      "symbol": "BNB/USDT",
+      "signal": "LONG",
+      "created": 1798126404.520124,
+      "hit": false,
+      "resolved_at": 1798145662.5100677
+    },
+    {
+      "id": "SOL/USDT|LONG|1798126404.5201244",
+      "symbol": "SOL/USDT",
+      "signal": "LONG",
+      "created": 1798126404.5201244,
+      "hit": false,
+      "resolved_at": 1798145662.5100677
     }
   ]
 }
