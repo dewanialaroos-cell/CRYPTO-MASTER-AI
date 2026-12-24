@@ -14,62 +14,68 @@
       "created": 1798076745.7765
     },
     {
-      "symbol": "LTC/USDT",
+      "symbol": "ARB/USDT",
       "signal": "LONG",
-      "entry": 42.35,
-      "created": 1798076745.776501
-    },
-    {
-      "symbol": "PIEVERSE/USDT",
-      "signal": "LONG",
-      "entry": 4.0308,
-      "created": 1798076745.7765017
+      "entry": 0.11119,
+      "created": 1798099047.728426
     },
     {
       "symbol": "UNI/USDT",
       "signal": "LONG",
-      "entry": 4.388,
-      "created": 1798076745.7765026
-    },
-    {
-      "symbol": "HYPE/USDT",
-      "signal": "LONG",
-      "entry": 68.381,
-      "created": 1798076745.776503
-    },
-    {
-      "symbol": "TAO/USDT",
-      "signal": "LONG",
-      "entry": 169.29,
-      "created": 1798076745.7765036
-    },
-    {
-      "symbol": "DOGE/USDT",
-      "signal": "LONG",
-      "entry": 0.04976,
-      "created": 1798076745.776504
-    },
-    {
-      "symbol": "LINK/USDT",
-      "signal": "LONG",
-      "entry": 7.752,
-      "created": 1798076745.7765062
-    },
-    {
-      "symbol": "ETH/USDT",
-      "signal": "LONG",
-      "entry": 1530.43,
-      "created": 1798076745.776507
+      "entry": 4.479,
+      "created": 1798099047.7284272
     },
     {
       "symbol": "ENA/USDT",
       "signal": "LONG",
-      "entry": 0.12605,
-      "created": 1798076745.7765074
+      "entry": 0.12699,
+      "created": 1798099047.7284281
+    },
+    {
+      "symbol": "LINK/USDT",
+      "signal": "LONG",
+      "entry": 7.818,
+      "created": 1798099047.7284286
+    },
+    {
+      "symbol": "TAO/USDT",
+      "signal": "LONG",
+      "entry": 170.4,
+      "created": 1798099047.7284293
+    },
+    {
+      "symbol": "DOGE/USDT",
+      "signal": "LONG",
+      "entry": 0.05011,
+      "created": 1798099047.7284296
+    },
+    {
+      "symbol": "HYPE/USDT",
+      "signal": "LONG",
+      "entry": 69.186,
+      "created": 1798099047.72843
+    },
+    {
+      "symbol": "AVAX/USDT",
+      "signal": "LONG",
+      "entry": 5.916,
+      "created": 1798099047.7284322
+    },
+    {
+      "symbol": "ETH/USDT",
+      "signal": "LONG",
+      "entry": 1552.26,
+      "created": 1798099047.7284331
+    },
+    {
+      "symbol": "BTC/USDT",
+      "signal": "LONG",
+      "entry": 47826.1,
+      "created": 1798099047.7284338
     }
   ],
-  "total": 3493,
-  "hits": 1618,
+  "total": 3502,
+  "hits": 1625,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -11886,6 +11892,78 @@
       "created": 1798060942.0638142,
       "hit": true,
       "resolved_at": 1798076745.775665
+    },
+    {
+      "id": "LTC/USDT|LONG|1798076745.776501",
+      "symbol": "LTC/USDT",
+      "signal": "LONG",
+      "created": 1798076745.776501,
+      "hit": false,
+      "resolved_at": 1798099047.7266166
+    },
+    {
+      "id": "PIEVERSE/USDT|LONG|1798076745.7765017",
+      "symbol": "PIEVERSE/USDT",
+      "signal": "LONG",
+      "created": 1798076745.7765017,
+      "hit": false,
+      "resolved_at": 1798099047.7266166
+    },
+    {
+      "id": "UNI/USDT|LONG|1798076745.7765026",
+      "symbol": "UNI/USDT",
+      "signal": "LONG",
+      "created": 1798076745.7765026,
+      "hit": true,
+      "resolved_at": 1798099047.7266166
+    },
+    {
+      "id": "HYPE/USDT|LONG|1798076745.776503",
+      "symbol": "HYPE/USDT",
+      "signal": "LONG",
+      "created": 1798076745.776503,
+      "hit": true,
+      "resolved_at": 1798099047.7266166
+    },
+    {
+      "id": "TAO/USDT|LONG|1798076745.7765036",
+      "symbol": "TAO/USDT",
+      "signal": "LONG",
+      "created": 1798076745.7765036,
+      "hit": true,
+      "resolved_at": 1798099047.7266166
+    },
+    {
+      "id": "DOGE/USDT|LONG|1798076745.776504",
+      "symbol": "DOGE/USDT",
+      "signal": "LONG",
+      "created": 1798076745.776504,
+      "hit": true,
+      "resolved_at": 1798099047.7266166
+    },
+    {
+      "id": "LINK/USDT|LONG|1798076745.7765062",
+      "symbol": "LINK/USDT",
+      "signal": "LONG",
+      "created": 1798076745.7765062,
+      "hit": true,
+      "resolved_at": 1798099047.7266166
+    },
+    {
+      "id": "ETH/USDT|LONG|1798076745.776507",
+      "symbol": "ETH/USDT",
+      "signal": "LONG",
+      "created": 1798076745.776507,
+      "hit": true,
+      "resolved_at": 1798099047.7266166
+    },
+    {
+      "id": "ENA/USDT|LONG|1798076745.7765074",
+      "symbol": "ENA/USDT",
+      "signal": "LONG",
+      "created": 1798076745.7765074,
+      "hit": true,
+      "resolved_at": 1798099047.7266166
     }
   ]
 }
