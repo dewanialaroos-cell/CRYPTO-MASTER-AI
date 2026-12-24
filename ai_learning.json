@@ -2,26 +2,74 @@
   "version": 1,
   "pending": [
     {
-      "symbol": "KCS/USDT",
-      "signal": "SHORT",
-      "entry": 2.487,
-      "created": 1798041731.004631
-    },
-    {
-      "symbol": "STRK/USDT",
-      "signal": "LONG",
-      "entry": 0.05487,
-      "created": 1798060942.0638142
-    },
-    {
       "symbol": "WLD/USDT",
       "signal": "LONG",
       "entry": 0.2573,
       "created": 1798060942.063815
+    },
+    {
+      "symbol": "STRK/USDT",
+      "signal": "LONG",
+      "entry": 0.05513,
+      "created": 1798076745.7765
+    },
+    {
+      "symbol": "LTC/USDT",
+      "signal": "LONG",
+      "entry": 42.35,
+      "created": 1798076745.776501
+    },
+    {
+      "symbol": "PIEVERSE/USDT",
+      "signal": "LONG",
+      "entry": 4.0308,
+      "created": 1798076745.7765017
+    },
+    {
+      "symbol": "UNI/USDT",
+      "signal": "LONG",
+      "entry": 4.388,
+      "created": 1798076745.7765026
+    },
+    {
+      "symbol": "HYPE/USDT",
+      "signal": "LONG",
+      "entry": 68.381,
+      "created": 1798076745.776503
+    },
+    {
+      "symbol": "TAO/USDT",
+      "signal": "LONG",
+      "entry": 169.29,
+      "created": 1798076745.7765036
+    },
+    {
+      "symbol": "DOGE/USDT",
+      "signal": "LONG",
+      "entry": 0.04976,
+      "created": 1798076745.776504
+    },
+    {
+      "symbol": "LINK/USDT",
+      "signal": "LONG",
+      "entry": 7.752,
+      "created": 1798076745.7765062
+    },
+    {
+      "symbol": "ETH/USDT",
+      "signal": "LONG",
+      "entry": 1530.43,
+      "created": 1798076745.776507
+    },
+    {
+      "symbol": "ENA/USDT",
+      "signal": "LONG",
+      "entry": 0.12605,
+      "created": 1798076745.7765074
     }
   ],
-  "total": 3491,
-  "hits": 1617,
+  "total": 3493,
+  "hits": 1618,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -11822,6 +11870,22 @@
       "created": 1798041731.0046315,
       "hit": true,
       "resolved_at": 1798060942.063002
+    },
+    {
+      "id": "KCS/USDT|SHORT|1798041731.004631",
+      "symbol": "KCS/USDT",
+      "signal": "SHORT",
+      "created": 1798041731.004631,
+      "hit": false,
+      "resolved_at": 1798076745.775665
+    },
+    {
+      "id": "STRK/USDT|LONG|1798060942.0638142",
+      "symbol": "STRK/USDT",
+      "signal": "LONG",
+      "created": 1798060942.0638142,
+      "hit": true,
+      "resolved_at": 1798076745.775665
     }
   ]
 }
