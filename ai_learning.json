@@ -2,13 +2,31 @@
   "version": 1,
   "pending": [
     {
+      "symbol": "PIEVERSE/USDT",
+      "signal": "LONG",
+      "entry": 4.0813,
+      "created": 1798231192.647982
+    },
+    {
+      "symbol": "HYPE/USDT",
+      "signal": "LONG",
+      "entry": 69.545,
+      "created": 1798231192.6479826
+    },
+    {
       "symbol": "STRK/USDT",
       "signal": "LONG",
-      "entry": 0.0622,
-      "created": 1798211762.9425817
+      "entry": 0.06167,
+      "created": 1798231192.6479828
+    },
+    {
+      "symbol": "TAO/USDT",
+      "signal": "LONG",
+      "entry": 169.47,
+      "created": 1798231192.6479833
     }
   ],
-  "total": 3541,
+  "total": 3542,
   "hits": 1641,
   "resolved": [
     {
@@ -12210,6 +12228,14 @@
       "created": 1798184576.6867857,
       "hit": false,
       "resolved_at": 1798211762.9416132
+    },
+    {
+      "id": "STRK/USDT|LONG|1798211762.9425817",
+      "symbol": "STRK/USDT",
+      "signal": "LONG",
+      "created": 1798211762.9425817,
+      "hit": false,
+      "resolved_at": 1798231192.6473799
     }
   ]
 }
