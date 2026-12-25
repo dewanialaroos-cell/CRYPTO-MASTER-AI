@@ -2,61 +2,13 @@
   "version": 1,
   "pending": [
     {
-      "symbol": "AAVE/USDT",
-      "signal": "LONG",
-      "entry": 94.7,
-      "created": 1798161119.043514
-    },
-    {
-      "symbol": "PUMP/USDT",
-      "signal": "LONG",
-      "entry": 0.003237,
-      "created": 1798161119.043515
-    },
-    {
-      "symbol": "NVDAB/USDT",
-      "signal": "LONG",
-      "entry": 140.91,
-      "created": 1798161119.043518
-    },
-    {
-      "symbol": "TAO/USDT",
-      "signal": "LONG",
-      "entry": 169.89,
-      "created": 1798184576.6867828
-    },
-    {
       "symbol": "STRK/USDT",
       "signal": "LONG",
-      "entry": 0.06358,
-      "created": 1798184576.6867838
-    },
-    {
-      "symbol": "UNI/USDT",
-      "signal": "LONG",
-      "entry": 4.509,
-      "created": 1798184576.6867845
-    },
-    {
-      "symbol": "WIF/USDT",
-      "signal": "LONG",
-      "entry": 0.1167,
-      "created": 1798184576.686785
-    },
-    {
-      "symbol": "HYPE/USDT",
-      "signal": "LONG",
-      "entry": 70.053,
-      "created": 1798184576.6867852
-    },
-    {
-      "symbol": "XLM/USDT",
-      "signal": "LONG",
-      "entry": 0.12051,
-      "created": 1798184576.6867857
+      "entry": 0.0622,
+      "created": 1798211762.9425817
     }
   ],
-  "total": 3535,
+  "total": 3541,
   "hits": 1641,
   "resolved": [
     {
@@ -12210,6 +12162,54 @@
       "created": 1798161119.0435174,
       "hit": false,
       "resolved_at": 1798184576.6854124
+    },
+    {
+      "id": "TAO/USDT|LONG|1798184576.6867828",
+      "symbol": "TAO/USDT",
+      "signal": "LONG",
+      "created": 1798184576.6867828,
+      "hit": false,
+      "resolved_at": 1798211762.9416132
+    },
+    {
+      "id": "STRK/USDT|LONG|1798184576.6867838",
+      "symbol": "STRK/USDT",
+      "signal": "LONG",
+      "created": 1798184576.6867838,
+      "hit": false,
+      "resolved_at": 1798211762.9416132
+    },
+    {
+      "id": "UNI/USDT|LONG|1798184576.6867845",
+      "symbol": "UNI/USDT",
+      "signal": "LONG",
+      "created": 1798184576.6867845,
+      "hit": false,
+      "resolved_at": 1798211762.9416132
+    },
+    {
+      "id": "WIF/USDT|LONG|1798184576.686785",
+      "symbol": "WIF/USDT",
+      "signal": "LONG",
+      "created": 1798184576.686785,
+      "hit": false,
+      "resolved_at": 1798211762.9416132
+    },
+    {
+      "id": "HYPE/USDT|LONG|1798184576.6867852",
+      "symbol": "HYPE/USDT",
+      "signal": "LONG",
+      "created": 1798184576.6867852,
+      "hit": false,
+      "resolved_at": 1798211762.9416132
+    },
+    {
+      "id": "XLM/USDT|LONG|1798184576.6867857",
+      "symbol": "XLM/USDT",
+      "signal": "LONG",
+      "created": 1798184576.6867857,
+      "hit": false,
+      "resolved_at": 1798211762.9416132
     }
   ]
 }
