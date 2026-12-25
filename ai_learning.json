@@ -4,36 +4,66 @@
     {
       "symbol": "STRK/USDT",
       "signal": "LONG",
-      "entry": 0.06472,
-      "created": 1798145662.511671
+      "entry": 0.0658,
+      "created": 1798161119.0435128
     },
     {
       "symbol": "HYPE/USDT",
       "signal": "LONG",
-      "entry": 68.847,
-      "created": 1798145662.511672
+      "entry": 70.28,
+      "created": 1798161119.0435135
+    },
+    {
+      "symbol": "AAVE/USDT",
+      "signal": "LONG",
+      "entry": 94.7,
+      "created": 1798161119.043514
+    },
+    {
+      "symbol": "UNI/USDT",
+      "signal": "LONG",
+      "entry": 4.493,
+      "created": 1798161119.0435143
+    },
+    {
+      "symbol": "LINK/USDT",
+      "signal": "LONG",
+      "entry": 7.956,
+      "created": 1798161119.0435147
+    },
+    {
+      "symbol": "PUMP/USDT",
+      "signal": "LONG",
+      "entry": 0.003237,
+      "created": 1798161119.043515
+    },
+    {
+      "symbol": "BTC/USDT",
+      "signal": "LONG",
+      "entry": 49486.92,
+      "created": 1798161119.0435154
+    },
+    {
+      "symbol": "ETH/USDT",
+      "signal": "LONG",
+      "entry": 1566.55,
+      "created": 1798161119.0435166
     },
     {
       "symbol": "LTC/USDT",
       "signal": "LONG",
-      "entry": 42.44,
-      "created": 1798145662.5116725
+      "entry": 42.45,
+      "created": 1798161119.0435174
     },
     {
-      "symbol": "ZEC/USDT",
+      "symbol": "NVDAB/USDT",
       "signal": "LONG",
-      "entry": 756.69,
-      "created": 1798145662.511673
-    },
-    {
-      "symbol": "TAO/USDT",
-      "signal": "LONG",
-      "entry": 167.61,
-      "created": 1798145662.5116737
+      "entry": 140.91,
+      "created": 1798161119.043518
     }
   ],
-  "total": 3523,
-  "hits": 1635,
+  "total": 3528,
+  "hits": 1639,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -12090,6 +12120,46 @@
       "created": 1798126404.5201244,
       "hit": false,
       "resolved_at": 1798145662.5100677
+    },
+    {
+      "id": "STRK/USDT|LONG|1798145662.511671",
+      "symbol": "STRK/USDT",
+      "signal": "LONG",
+      "created": 1798145662.511671,
+      "hit": true,
+      "resolved_at": 1798161119.042674
+    },
+    {
+      "id": "HYPE/USDT|LONG|1798145662.511672",
+      "symbol": "HYPE/USDT",
+      "signal": "LONG",
+      "created": 1798145662.511672,
+      "hit": true,
+      "resolved_at": 1798161119.042674
+    },
+    {
+      "id": "LTC/USDT|LONG|1798145662.5116725",
+      "symbol": "LTC/USDT",
+      "signal": "LONG",
+      "created": 1798145662.5116725,
+      "hit": false,
+      "resolved_at": 1798161119.042674
+    },
+    {
+      "id": "ZEC/USDT|LONG|1798145662.511673",
+      "symbol": "ZEC/USDT",
+      "signal": "LONG",
+      "created": 1798145662.511673,
+      "hit": true,
+      "resolved_at": 1798161119.042674
+    },
+    {
+      "id": "TAO/USDT|LONG|1798145662.5116737",
+      "symbol": "TAO/USDT",
+      "signal": "LONG",
+      "created": 1798145662.5116737,
+      "hit": true,
+      "resolved_at": 1798161119.042674
     }
   ]
 }
