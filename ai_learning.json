@@ -24,6 +24,48 @@
       "signal": "LONG",
       "entry": 169.47,
       "created": 1798231192.6479833
+    },
+    {
+      "symbol": "LINK/USDT",
+      "signal": "LONG",
+      "entry": 7.953,
+      "created": 1798245590.7159088
+    },
+    {
+      "symbol": "ENA/USDT",
+      "signal": "LONG",
+      "entry": 0.13147,
+      "created": 1798245590.7159104
+    },
+    {
+      "symbol": "ZEC/USDT",
+      "signal": "LONG",
+      "entry": 811.46,
+      "created": 1798245590.7159111
+    },
+    {
+      "symbol": "LTC/USDT",
+      "signal": "LONG",
+      "entry": 42.35,
+      "created": 1798245590.715912
+    },
+    {
+      "symbol": "BTC/USDT",
+      "signal": "LONG",
+      "entry": 49920.6,
+      "created": 1798245590.7159142
+    },
+    {
+      "symbol": "UNI/USDT",
+      "signal": "LONG",
+      "entry": 4.489,
+      "created": 1798245590.715915
+    },
+    {
+      "symbol": "SUI/USDT",
+      "signal": "LONG",
+      "entry": 0.5895,
+      "created": 1798245590.7159154
     }
   ],
   "total": 3542,
