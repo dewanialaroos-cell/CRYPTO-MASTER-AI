@@ -2,56 +2,68 @@
   "version": 1,
   "pending": [
     {
-      "symbol": "PIEVERSE/USDT",
-      "signal": "LONG",
-      "entry": 4.3221,
-      "created": 1798293017.3870754
-    },
-    {
       "symbol": "TAO/USDT",
       "signal": "LONG",
-      "entry": 178.66,
-      "created": 1798293017.3870766
+      "entry": 181.31,
+      "created": 1798310607.5022535
+    },
+    {
+      "symbol": "PIEVERSE/USDT",
+      "signal": "LONG",
+      "entry": 4.3465,
+      "created": 1798310607.5022542
+    },
+    {
+      "symbol": "UNI/USDT",
+      "signal": "LONG",
+      "entry": 4.503,
+      "created": 1798310607.5022552
     },
     {
       "symbol": "HYPE/USDT",
       "signal": "LONG",
-      "entry": 69.662,
-      "created": 1798293017.3870773
-    },
-    {
-      "symbol": "ZEC/USDT",
-      "signal": "LONG",
-      "entry": 812.08,
-      "created": 1798293017.3870776
-    },
-    {
-      "symbol": "ELSA/USDT",
-      "signal": "SHORT",
-      "entry": 0.08599,
-      "created": 1798293017.3870783
-    },
-    {
-      "symbol": "AVAX/USDT",
-      "signal": "SHORT",
-      "entry": 5.718,
-      "created": 1798293017.387079
-    },
-    {
-      "symbol": "ETH/USDT",
-      "signal": "LONG",
-      "entry": 1576.44,
-      "created": 1798293017.3870795
+      "entry": 70.163,
+      "created": 1798310607.5022557
     },
     {
       "symbol": "STRK/USDT",
       "signal": "LONG",
-      "entry": 0.06006,
-      "created": 1798293017.3870814
+      "entry": 0.06071,
+      "created": 1798310607.5022562
+    },
+    {
+      "symbol": "OKB/USDT",
+      "signal": "LONG",
+      "entry": 82.42,
+      "created": 1798310607.5022564
+    },
+    {
+      "symbol": "BTC/USDT",
+      "signal": "LONG",
+      "entry": 49681.4,
+      "created": 1798310607.5022566
+    },
+    {
+      "symbol": "ETH/USDT",
+      "signal": "LONG",
+      "entry": 1584.88,
+      "created": 1798310607.5022585
+    },
+    {
+      "symbol": "ENA/USDT",
+      "signal": "LONG",
+      "entry": 0.12957,
+      "created": 1798310607.502259
+    },
+    {
+      "symbol": "ZEC/USDT",
+      "signal": "LONG",
+      "entry": 808.86,
+      "created": 1798310607.5022597
     }
   ],
-  "total": 3557,
-  "hits": 1645,
+  "total": 3565,
+  "hits": 1650,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -12380,6 +12392,70 @@
       "created": 1798267569.2059624,
       "hit": true,
       "resolved_at": 1798293017.3858728
+    },
+    {
+      "id": "PIEVERSE/USDT|LONG|1798293017.3870754",
+      "symbol": "PIEVERSE/USDT",
+      "signal": "LONG",
+      "created": 1798293017.3870754,
+      "hit": true,
+      "resolved_at": 1798310607.5007572
+    },
+    {
+      "id": "TAO/USDT|LONG|1798293017.3870766",
+      "symbol": "TAO/USDT",
+      "signal": "LONG",
+      "created": 1798293017.3870766,
+      "hit": true,
+      "resolved_at": 1798310607.5007572
+    },
+    {
+      "id": "HYPE/USDT|LONG|1798293017.3870773",
+      "symbol": "HYPE/USDT",
+      "signal": "LONG",
+      "created": 1798293017.3870773,
+      "hit": true,
+      "resolved_at": 1798310607.5007572
+    },
+    {
+      "id": "ZEC/USDT|LONG|1798293017.3870776",
+      "symbol": "ZEC/USDT",
+      "signal": "LONG",
+      "created": 1798293017.3870776,
+      "hit": false,
+      "resolved_at": 1798310607.5007572
+    },
+    {
+      "id": "ELSA/USDT|SHORT|1798293017.3870783",
+      "symbol": "ELSA/USDT",
+      "signal": "SHORT",
+      "created": 1798293017.3870783,
+      "hit": false,
+      "resolved_at": 1798310607.5007572
+    },
+    {
+      "id": "AVAX/USDT|SHORT|1798293017.387079",
+      "symbol": "AVAX/USDT",
+      "signal": "SHORT",
+      "created": 1798293017.387079,
+      "hit": false,
+      "resolved_at": 1798310607.5007572
+    },
+    {
+      "id": "ETH/USDT|LONG|1798293017.3870795",
+      "symbol": "ETH/USDT",
+      "signal": "LONG",
+      "created": 1798293017.3870795,
+      "hit": true,
+      "resolved_at": 1798310607.5007572
+    },
+    {
+      "id": "STRK/USDT|LONG|1798293017.3870814",
+      "symbol": "STRK/USDT",
+      "signal": "LONG",
+      "created": 1798293017.3870814,
+      "hit": true,
+      "resolved_at": 1798310607.5007572
     }
   ]
 }
