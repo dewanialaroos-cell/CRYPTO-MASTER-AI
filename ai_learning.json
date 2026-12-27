@@ -2,68 +2,50 @@
   "version": 1,
   "pending": [
     {
-      "symbol": "TAO/USDT",
-      "signal": "LONG",
-      "entry": 181.31,
-      "created": 1798310607.5022535
-    },
-    {
-      "symbol": "PIEVERSE/USDT",
-      "signal": "LONG",
-      "entry": 4.3465,
-      "created": 1798310607.5022542
-    },
-    {
-      "symbol": "UNI/USDT",
-      "signal": "LONG",
-      "entry": 4.503,
-      "created": 1798310607.5022552
-    },
-    {
-      "symbol": "HYPE/USDT",
-      "signal": "LONG",
-      "entry": 70.163,
-      "created": 1798310607.5022557
-    },
-    {
       "symbol": "STRK/USDT",
       "signal": "LONG",
       "entry": 0.06071,
       "created": 1798310607.5022562
     },
     {
-      "symbol": "OKB/USDT",
+      "symbol": "PIEVERSE/USDT",
       "signal": "LONG",
-      "entry": 82.42,
-      "created": 1798310607.5022564
-    },
-    {
-      "symbol": "BTC/USDT",
-      "signal": "LONG",
-      "entry": 49681.4,
-      "created": 1798310607.5022566
+      "entry": 4.3472,
+      "created": 1798336395.4364
     },
     {
       "symbol": "ETH/USDT",
       "signal": "LONG",
-      "entry": 1584.88,
-      "created": 1798310607.5022585
+      "entry": 1581.32,
+      "created": 1798336395.436401
     },
     {
-      "symbol": "ENA/USDT",
+      "symbol": "UNI/USDT",
       "signal": "LONG",
-      "entry": 0.12957,
-      "created": 1798310607.502259
+      "entry": 4.503,
+      "created": 1798336395.4364016
     },
     {
-      "symbol": "ZEC/USDT",
+      "symbol": "ELSA/USDT",
+      "signal": "SHORT",
+      "entry": 0.08429,
+      "created": 1798336395.436402
+    },
+    {
+      "symbol": "BNB/USDT",
       "signal": "LONG",
-      "entry": 808.86,
-      "created": 1798310607.5022597
+      "entry": 467.57,
+      "created": 1798336395.4364028
+    },
+    {
+      "symbol": "TAO/USDT",
+      "signal": "LONG",
+      "entry": 183.29,
+      "created": 1798336395.4364033
     }
   ],
-  "total": 3565,
-  "hits": 1650,
+  "total": 3574,
+  "hits": 1652,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -12456,6 +12438,78 @@
       "created": 1798293017.3870814,
       "hit": true,
       "resolved_at": 1798310607.5007572
+    },
+    {
+      "id": "TAO/USDT|LONG|1798310607.5022535",
+      "symbol": "TAO/USDT",
+      "signal": "LONG",
+      "created": 1798310607.5022535,
+      "hit": true,
+      "resolved_at": 1798336395.4348447
+    },
+    {
+      "id": "PIEVERSE/USDT|LONG|1798310607.5022542",
+      "symbol": "PIEVERSE/USDT",
+      "signal": "LONG",
+      "created": 1798310607.5022542,
+      "hit": false,
+      "resolved_at": 1798336395.4348447
+    },
+    {
+      "id": "UNI/USDT|LONG|1798310607.5022552",
+      "symbol": "UNI/USDT",
+      "signal": "LONG",
+      "created": 1798310607.5022552,
+      "hit": false,
+      "resolved_at": 1798336395.4348447
+    },
+    {
+      "id": "HYPE/USDT|LONG|1798310607.5022557",
+      "symbol": "HYPE/USDT",
+      "signal": "LONG",
+      "created": 1798310607.5022557,
+      "hit": false,
+      "resolved_at": 1798336395.4348447
+    },
+    {
+      "id": "OKB/USDT|LONG|1798310607.5022564",
+      "symbol": "OKB/USDT",
+      "signal": "LONG",
+      "created": 1798310607.5022564,
+      "hit": true,
+      "resolved_at": 1798336395.4348447
+    },
+    {
+      "id": "BTC/USDT|LONG|1798310607.5022566",
+      "symbol": "BTC/USDT",
+      "signal": "LONG",
+      "created": 1798310607.5022566,
+      "hit": false,
+      "resolved_at": 1798336395.4348447
+    },
+    {
+      "id": "ETH/USDT|LONG|1798310607.5022585",
+      "symbol": "ETH/USDT",
+      "signal": "LONG",
+      "created": 1798310607.5022585,
+      "hit": false,
+      "resolved_at": 1798336395.4348447
+    },
+    {
+      "id": "ENA/USDT|LONG|1798310607.502259",
+      "symbol": "ENA/USDT",
+      "signal": "LONG",
+      "created": 1798310607.502259,
+      "hit": false,
+      "resolved_at": 1798336395.4348447
+    },
+    {
+      "id": "ZEC/USDT|LONG|1798310607.5022597",
+      "symbol": "ZEC/USDT",
+      "signal": "LONG",
+      "created": 1798310607.5022597,
+      "hit": false,
+      "resolved_at": 1798336395.4348447
     }
   ]
 }
