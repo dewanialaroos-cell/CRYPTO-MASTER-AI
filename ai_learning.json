@@ -60,6 +60,36 @@
       "signal": "LONG",
       "entry": 822.62,
       "created": 1798402110.168429
+    },
+    {
+      "symbol": "XRP/USDT",
+      "signal": "SHORT",
+      "entry": 0.7898,
+      "created": 1798415978.7903686
+    },
+    {
+      "symbol": "DOT/USDT",
+      "signal": "SHORT",
+      "entry": 0.5303,
+      "created": 1798415978.79037
+    },
+    {
+      "symbol": "SUI/USDT",
+      "signal": "SHORT",
+      "entry": 0.564,
+      "created": 1798415978.7903707
+    },
+    {
+      "symbol": "XLM/USDT",
+      "signal": "SHORT",
+      "entry": 0.11338,
+      "created": 1798415978.7903721
+    },
+    {
+      "symbol": "AVAX/USDT",
+      "signal": "SHORT",
+      "entry": 5.705,
+      "created": 1798415978.7903726
     }
   ],
   "total": 3601,
