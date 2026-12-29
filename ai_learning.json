@@ -2,52 +2,10 @@
   "version": 1,
   "pending": [
     {
-      "symbol": "XSOXL/USDT",
-      "signal": "LONG",
-      "entry": 39.95,
-      "created": 1798504902.7476096
-    },
-    {
-      "symbol": "XRP/USDT",
-      "signal": "SHORT",
-      "entry": 0.7603,
-      "created": 1798530239.1072743
-    },
-    {
-      "symbol": "OKB/USDT",
-      "signal": "LONG",
-      "entry": 88.47,
-      "created": 1798530239.1072752
-    },
-    {
-      "symbol": "DOGE/USDT",
-      "signal": "SHORT",
-      "entry": 0.0471,
-      "created": 1798530239.1072757
-    },
-    {
       "symbol": "XLM/USDT",
       "signal": "SHORT",
       "entry": 0.11073,
       "created": 1798530239.1072762
-    },
-    {
-      "symbol": "AVAX/USDT",
-      "signal": "SHORT",
-      "entry": 5.593,
-      "created": 1798530239.1072764
-    },
-    {
-      "symbol": "PIEVERSE/USDT",
-      "signal": "LONG",
-      "entry": 4.5339,
-      "created": 1798530239.1072772
-    },
-    {
-      "symbol": "DOT/USDT",
-      "signal": "SHORT",
-      "entry": 0.5145,
-      "created": 1798530239.1072776
     },
     {
       "symbol": "WIF/USDT",
@@ -56,14 +14,68 @@
       "created": 1798530239.1072788
     },
     {
-      "symbol": "ELSA/USDT",
+      "symbol": "XRP/USDT",
+      "signal": "SHORT",
+      "entry": 0.7496,
+      "created": 1798560070.9065518
+    },
+    {
+      "symbol": "SUI/USDT",
+      "signal": "SHORT",
+      "entry": 0.5515,
+      "created": 1798560070.9065528
+    },
+    {
+      "symbol": "DOGE/USDT",
+      "signal": "SHORT",
+      "entry": 0.04612,
+      "created": 1798560070.9065535
+    },
+    {
+      "symbol": "ZEC/USDT",
       "signal": "LONG",
-      "entry": 0.09219,
-      "created": 1798530239.1072798
+      "entry": 847.79,
+      "created": 1798560070.9065537
+    },
+    {
+      "symbol": "PIEVERSE/USDT",
+      "signal": "LONG",
+      "entry": 4.9192,
+      "created": 1798560070.9065545
+    },
+    {
+      "symbol": "ARB/USDT",
+      "signal": "SHORT",
+      "entry": 0.0962,
+      "created": 1798560070.906555
+    },
+    {
+      "symbol": "STRK/USDT",
+      "signal": "LONG",
+      "entry": 0.05886,
+      "created": 1798560070.9065554
+    },
+    {
+      "symbol": "PUMP/USDT",
+      "signal": "LONG",
+      "entry": 0.003448,
+      "created": 1798560070.9065568
+    },
+    {
+      "symbol": "DOT/USDT",
+      "signal": "SHORT",
+      "entry": 0.5163,
+      "created": 1798560070.9065578
+    },
+    {
+      "symbol": "VVV/USDT",
+      "signal": "LONG",
+      "entry": 36.93,
+      "created": 1798560070.9065583
     }
   ],
-  "total": 3640,
-  "hits": 1688,
+  "total": 3647,
+  "hits": 1693,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -13056,6 +13068,62 @@
       "created": 1798504902.747609,
       "hit": false,
       "resolved_at": 1798530239.1057642
+    },
+    {
+      "id": "XRP/USDT|SHORT|1798530239.1072743",
+      "symbol": "XRP/USDT",
+      "signal": "SHORT",
+      "created": 1798530239.1072743,
+      "hit": true,
+      "resolved_at": 1798560070.905232
+    },
+    {
+      "id": "OKB/USDT|LONG|1798530239.1072752",
+      "symbol": "OKB/USDT",
+      "signal": "LONG",
+      "created": 1798530239.1072752,
+      "hit": false,
+      "resolved_at": 1798560070.905232
+    },
+    {
+      "id": "DOGE/USDT|SHORT|1798530239.1072757",
+      "symbol": "DOGE/USDT",
+      "signal": "SHORT",
+      "created": 1798530239.1072757,
+      "hit": true,
+      "resolved_at": 1798560070.905232
+    },
+    {
+      "id": "AVAX/USDT|SHORT|1798530239.1072764",
+      "symbol": "AVAX/USDT",
+      "signal": "SHORT",
+      "created": 1798530239.1072764,
+      "hit": true,
+      "resolved_at": 1798560070.905232
+    },
+    {
+      "id": "PIEVERSE/USDT|LONG|1798530239.1072772",
+      "symbol": "PIEVERSE/USDT",
+      "signal": "LONG",
+      "created": 1798530239.1072772,
+      "hit": true,
+      "resolved_at": 1798560070.905232
+    },
+    {
+      "id": "DOT/USDT|SHORT|1798530239.1072776",
+      "symbol": "DOT/USDT",
+      "signal": "SHORT",
+      "created": 1798530239.1072776,
+      "hit": false,
+      "resolved_at": 1798560070.905232
+    },
+    {
+      "id": "ELSA/USDT|LONG|1798530239.1072798",
+      "symbol": "ELSA/USDT",
+      "signal": "LONG",
+      "created": 1798530239.1072798,
+      "hit": true,
+      "resolved_at": 1798560070.905232
     }
   ]
 }
