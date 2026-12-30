@@ -2,38 +2,62 @@
   "version": 1,
   "pending": [
     {
-      "symbol": "STRK/USDT",
-      "signal": "LONG",
-      "entry": 0.06427,
-      "created": 1798624724.295706
-    },
-    {
-      "symbol": "UNI/USDT",
-      "signal": "LONG",
-      "entry": 4.642,
-      "created": 1798624724.2957072
-    },
-    {
-      "symbol": "PREDICT/USDT",
-      "signal": "LONG",
-      "entry": 0.7375,
-      "created": 1798624724.2957077
-    },
-    {
-      "symbol": "ZEC/USDT",
-      "signal": "LONG",
-      "entry": 933.36,
-      "created": 1798624724.2957082
-    },
-    {
       "symbol": "OKB/USDT",
       "signal": "LONG",
       "entry": 87.11,
       "created": 1798624724.2957084
+    },
+    {
+      "symbol": "STRK/USDT",
+      "signal": "LONG",
+      "entry": 0.07198,
+      "created": 1798652116.8781526
+    },
+    {
+      "symbol": "XRP/USDT",
+      "signal": "SHORT",
+      "entry": 0.7461,
+      "created": 1798652116.8781536
+    },
+    {
+      "symbol": "BANANA/USDT",
+      "signal": "LONG",
+      "entry": 5.114,
+      "created": 1798652116.878154
+    },
+    {
+      "symbol": "UNI/USDT",
+      "signal": "LONG",
+      "entry": 4.755,
+      "created": 1798652116.8781543
+    },
+    {
+      "symbol": "ZEC/USDT",
+      "signal": "LONG",
+      "entry": 947.74,
+      "created": 1798652116.8781548
+    },
+    {
+      "symbol": "AVAX/USDT",
+      "signal": "SHORT",
+      "entry": 5.55,
+      "created": 1798652116.878155
+    },
+    {
+      "symbol": "NEAR/USDT",
+      "signal": "LONG",
+      "entry": 2.446,
+      "created": 1798652116.8781552
+    },
+    {
+      "symbol": "SUI/USDT",
+      "signal": "SHORT",
+      "entry": 0.5494,
+      "created": 1798652116.878157
     }
   ],
-  "total": 3676,
-  "hits": 1704,
+  "total": 3680,
+  "hits": 1707,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -13314,6 +13338,38 @@
       "created": 1798598683.6154602,
       "hit": false,
       "resolved_at": 1798624724.2939825
+    },
+    {
+      "id": "STRK/USDT|LONG|1798624724.295706",
+      "symbol": "STRK/USDT",
+      "signal": "LONG",
+      "created": 1798624724.295706,
+      "hit": true,
+      "resolved_at": 1798652116.877196
+    },
+    {
+      "id": "UNI/USDT|LONG|1798624724.2957072",
+      "symbol": "UNI/USDT",
+      "signal": "LONG",
+      "created": 1798624724.2957072,
+      "hit": true,
+      "resolved_at": 1798652116.877196
+    },
+    {
+      "id": "PREDICT/USDT|LONG|1798624724.2957077",
+      "symbol": "PREDICT/USDT",
+      "signal": "LONG",
+      "created": 1798624724.2957077,
+      "hit": false,
+      "resolved_at": 1798652116.877196
+    },
+    {
+      "id": "ZEC/USDT|LONG|1798624724.2957082",
+      "symbol": "ZEC/USDT",
+      "signal": "LONG",
+      "created": 1798624724.2957082,
+      "hit": true,
+      "resolved_at": 1798652116.877196
     }
   ]
 }
