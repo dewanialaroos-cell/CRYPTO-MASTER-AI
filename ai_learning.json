@@ -2,74 +2,38 @@
   "version": 1,
   "pending": [
     {
-      "symbol": "VVV/USDT",
-      "signal": "LONG",
-      "entry": 36.93,
-      "created": 1798560070.9065583
-    },
-    {
       "symbol": "STRK/USDT",
       "signal": "LONG",
-      "entry": 0.06376,
-      "created": 1798598683.6154542
+      "entry": 0.06427,
+      "created": 1798624724.295706
     },
     {
-      "symbol": "OKB/USDT",
+      "symbol": "UNI/USDT",
       "signal": "LONG",
-      "entry": 87.39,
-      "created": 1798598683.6154552
+      "entry": 4.642,
+      "created": 1798624724.2957072
     },
     {
-      "symbol": "DOGE/USDT",
-      "signal": "SHORT",
-      "entry": 0.04605,
-      "created": 1798598683.6154556
-    },
-    {
-      "symbol": "SUI/USDT",
-      "signal": "SHORT",
-      "entry": 0.5481,
-      "created": 1798598683.615456
-    },
-    {
-      "symbol": "XRP/USDT",
-      "signal": "SHORT",
-      "entry": 0.7501,
-      "created": 1798598683.6154566
+      "symbol": "PREDICT/USDT",
+      "signal": "LONG",
+      "entry": 0.7375,
+      "created": 1798624724.2957077
     },
     {
       "symbol": "ZEC/USDT",
       "signal": "LONG",
-      "entry": 875.15,
-      "created": 1798598683.6154568
+      "entry": 933.36,
+      "created": 1798624724.2957082
     },
     {
-      "symbol": "BNB/USDT",
-      "signal": "SHORT",
-      "entry": 455.89,
-      "created": 1798598683.6154573
-    },
-    {
-      "symbol": "ASTER/USDT",
-      "signal": "SHORT",
-      "entry": 0.3893,
-      "created": 1798598683.6154587
-    },
-    {
-      "symbol": "AVAX/USDT",
-      "signal": "SHORT",
-      "entry": 5.504,
-      "created": 1798598683.6154597
-    },
-    {
-      "symbol": "ARB/USDT",
-      "signal": "SHORT",
-      "entry": 0.09431,
-      "created": 1798598683.6154602
+      "symbol": "OKB/USDT",
+      "signal": "LONG",
+      "entry": 87.11,
+      "created": 1798624724.2957084
     }
   ],
-  "total": 3666,
-  "hits": 1702,
+  "total": 3676,
+  "hits": 1704,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -13270,6 +13234,86 @@
       "created": 1798582205.308765,
       "hit": true,
       "resolved_at": 1798598683.614171
+    },
+    {
+      "id": "STRK/USDT|LONG|1798598683.6154542",
+      "symbol": "STRK/USDT",
+      "signal": "LONG",
+      "created": 1798598683.6154542,
+      "hit": true,
+      "resolved_at": 1798624724.2939825
+    },
+    {
+      "id": "OKB/USDT|LONG|1798598683.6154552",
+      "symbol": "OKB/USDT",
+      "signal": "LONG",
+      "created": 1798598683.6154552,
+      "hit": false,
+      "resolved_at": 1798624724.2939825
+    },
+    {
+      "id": "DOGE/USDT|SHORT|1798598683.6154556",
+      "symbol": "DOGE/USDT",
+      "signal": "SHORT",
+      "created": 1798598683.6154556,
+      "hit": false,
+      "resolved_at": 1798624724.2939825
+    },
+    {
+      "id": "SUI/USDT|SHORT|1798598683.615456",
+      "symbol": "SUI/USDT",
+      "signal": "SHORT",
+      "created": 1798598683.615456,
+      "hit": false,
+      "resolved_at": 1798624724.2939825
+    },
+    {
+      "id": "XRP/USDT|SHORT|1798598683.6154566",
+      "symbol": "XRP/USDT",
+      "signal": "SHORT",
+      "created": 1798598683.6154566,
+      "hit": false,
+      "resolved_at": 1798624724.2939825
+    },
+    {
+      "id": "ZEC/USDT|LONG|1798598683.6154568",
+      "symbol": "ZEC/USDT",
+      "signal": "LONG",
+      "created": 1798598683.6154568,
+      "hit": true,
+      "resolved_at": 1798624724.2939825
+    },
+    {
+      "id": "BNB/USDT|SHORT|1798598683.6154573",
+      "symbol": "BNB/USDT",
+      "signal": "SHORT",
+      "created": 1798598683.6154573,
+      "hit": false,
+      "resolved_at": 1798624724.2939825
+    },
+    {
+      "id": "ASTER/USDT|SHORT|1798598683.6154587",
+      "symbol": "ASTER/USDT",
+      "signal": "SHORT",
+      "created": 1798598683.6154587,
+      "hit": false,
+      "resolved_at": 1798624724.2939825
+    },
+    {
+      "id": "AVAX/USDT|SHORT|1798598683.6154597",
+      "symbol": "AVAX/USDT",
+      "signal": "SHORT",
+      "created": 1798598683.6154597,
+      "hit": false,
+      "resolved_at": 1798624724.2939825
+    },
+    {
+      "id": "ARB/USDT|SHORT|1798598683.6154602",
+      "symbol": "ARB/USDT",
+      "signal": "SHORT",
+      "created": 1798598683.6154602,
+      "hit": false,
+      "resolved_at": 1798624724.2939825
     }
   ]
 }
