@@ -2,56 +2,68 @@
   "version": 1,
   "pending": [
     {
-      "symbol": "TAO/USDT",
-      "signal": "SHORT",
-      "entry": 146.49,
-      "created": 1798841941.5437999
-    },
-    {
       "symbol": "XRP/USDT",
       "signal": "SHORT",
-      "entry": 0.7378,
-      "created": 1798841941.5438006
+      "entry": 0.7222,
+      "created": 1798858333.04579
     },
     {
-      "symbol": "LINK/USDT",
+      "symbol": "SUI/USDT",
       "signal": "SHORT",
-      "entry": 7.349,
-      "created": 1798841941.543801
+      "entry": 0.5288,
+      "created": 1798858333.0457907
     },
     {
-      "symbol": "ARB/USDT",
+      "symbol": "PEPE/USDT",
       "signal": "SHORT",
-      "entry": 0.09165,
-      "created": 1798841941.543801
-    },
-    {
-      "symbol": "PIEVERSE/USDT",
-      "signal": "LONG",
-      "entry": 4.3468,
-      "created": 1798841941.5438018
-    },
-    {
-      "symbol": "ASTER/USDT",
-      "signal": "SHORT",
-      "entry": 0.3916,
-      "created": 1798841941.5438023
-    },
-    {
-      "symbol": "DOT/USDT",
-      "signal": "SHORT",
-      "entry": 0.5207,
-      "created": 1798841941.543803
+      "entry": 3.4262e-06,
+      "created": 1798858333.045791
     },
     {
       "symbol": "SHIB/USDT",
       "signal": "SHORT",
-      "entry": 2.97e-06,
-      "created": 1798841941.543805
+      "entry": 2.902e-06,
+      "created": 1798858333.0457911
+    },
+    {
+      "symbol": "ARB/USDT",
+      "signal": "SHORT",
+      "entry": 0.08782,
+      "created": 1798858333.0458012
+    },
+    {
+      "symbol": "DOT/USDT",
+      "signal": "SHORT",
+      "entry": 0.5044,
+      "created": 1798858333.0458016
+    },
+    {
+      "symbol": "LTC/USDT",
+      "signal": "SHORT",
+      "entry": 38.66,
+      "created": 1798858333.0458016
+    },
+    {
+      "symbol": "ASTER/USDT",
+      "signal": "SHORT",
+      "entry": 0.3842,
+      "created": 1798858333.0458035
+    },
+    {
+      "symbol": "LINK/USDT",
+      "signal": "SHORT",
+      "entry": 7.176,
+      "created": 1798858333.045804
+    },
+    {
+      "symbol": "TAO/USDT",
+      "signal": "SHORT",
+      "entry": 146.93,
+      "created": 1798858333.0458045
     }
   ],
-  "total": 3744,
-  "hits": 1731,
+  "total": 3752,
+  "hits": 1737,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -13876,6 +13888,70 @@
       "created": 1798819736.34649,
       "hit": true,
       "resolved_at": 1798841941.5423732
+    },
+    {
+      "id": "TAO/USDT|SHORT|1798841941.5437999",
+      "symbol": "TAO/USDT",
+      "signal": "SHORT",
+      "created": 1798841941.5437999,
+      "hit": false,
+      "resolved_at": 1798858333.0445867
+    },
+    {
+      "id": "XRP/USDT|SHORT|1798841941.5438006",
+      "symbol": "XRP/USDT",
+      "signal": "SHORT",
+      "created": 1798841941.5438006,
+      "hit": true,
+      "resolved_at": 1798858333.0445867
+    },
+    {
+      "id": "LINK/USDT|SHORT|1798841941.543801",
+      "symbol": "LINK/USDT",
+      "signal": "SHORT",
+      "created": 1798841941.543801,
+      "hit": true,
+      "resolved_at": 1798858333.0445867
+    },
+    {
+      "id": "ARB/USDT|SHORT|1798841941.543801",
+      "symbol": "ARB/USDT",
+      "signal": "SHORT",
+      "created": 1798841941.543801,
+      "hit": true,
+      "resolved_at": 1798858333.0445867
+    },
+    {
+      "id": "PIEVERSE/USDT|LONG|1798841941.5438018",
+      "symbol": "PIEVERSE/USDT",
+      "signal": "LONG",
+      "created": 1798841941.5438018,
+      "hit": false,
+      "resolved_at": 1798858333.0445867
+    },
+    {
+      "id": "ASTER/USDT|SHORT|1798841941.5438023",
+      "symbol": "ASTER/USDT",
+      "signal": "SHORT",
+      "created": 1798841941.5438023,
+      "hit": true,
+      "resolved_at": 1798858333.0445867
+    },
+    {
+      "id": "DOT/USDT|SHORT|1798841941.543803",
+      "symbol": "DOT/USDT",
+      "signal": "SHORT",
+      "created": 1798841941.543803,
+      "hit": true,
+      "resolved_at": 1798858333.0445867
+    },
+    {
+      "id": "SHIB/USDT|SHORT|1798841941.543805",
+      "symbol": "SHIB/USDT",
+      "signal": "SHORT",
+      "created": 1798841941.543805,
+      "hit": true,
+      "resolved_at": 1798858333.0445867
     }
   ]
 }
