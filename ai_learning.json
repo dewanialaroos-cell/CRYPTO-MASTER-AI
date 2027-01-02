@@ -4,66 +4,66 @@
     {
       "symbol": "XRP/USDT",
       "signal": "SHORT",
-      "entry": 0.7222,
-      "created": 1798858333.04579
+      "entry": 0.7167,
+      "created": 1798884159.7254028
     },
     {
       "symbol": "SUI/USDT",
       "signal": "SHORT",
-      "entry": 0.5288,
-      "created": 1798858333.0457907
-    },
-    {
-      "symbol": "PEPE/USDT",
-      "signal": "SHORT",
-      "entry": 3.4262e-06,
-      "created": 1798858333.045791
-    },
-    {
-      "symbol": "SHIB/USDT",
-      "signal": "SHORT",
-      "entry": 2.902e-06,
-      "created": 1798858333.0457911
-    },
-    {
-      "symbol": "ARB/USDT",
-      "signal": "SHORT",
-      "entry": 0.08782,
-      "created": 1798858333.0458012
-    },
-    {
-      "symbol": "DOT/USDT",
-      "signal": "SHORT",
-      "entry": 0.5044,
-      "created": 1798858333.0458016
-    },
-    {
-      "symbol": "LTC/USDT",
-      "signal": "SHORT",
-      "entry": 38.66,
-      "created": 1798858333.0458016
-    },
-    {
-      "symbol": "ASTER/USDT",
-      "signal": "SHORT",
-      "entry": 0.3842,
-      "created": 1798858333.0458035
-    },
-    {
-      "symbol": "LINK/USDT",
-      "signal": "SHORT",
-      "entry": 7.176,
-      "created": 1798858333.045804
+      "entry": 0.5197,
+      "created": 1798884159.7254043
     },
     {
       "symbol": "TAO/USDT",
       "signal": "SHORT",
-      "entry": 146.93,
-      "created": 1798858333.0458045
+      "entry": 145.22,
+      "created": 1798884159.7254052
+    },
+    {
+      "symbol": "SOL/USDT",
+      "signal": "SHORT",
+      "entry": 57.42,
+      "created": 1798884159.7254057
+    },
+    {
+      "symbol": "ELSA/USDT",
+      "signal": "SHORT",
+      "entry": 0.08261,
+      "created": 1798884159.7254062
+    },
+    {
+      "symbol": "BNB/USDT",
+      "signal": "SHORT",
+      "entry": 447.18,
+      "created": 1798884159.7254066
+    },
+    {
+      "symbol": "DOGE/USDT",
+      "signal": "SHORT",
+      "entry": 0.04378,
+      "created": 1798884159.7254071
+    },
+    {
+      "symbol": "DOT/USDT",
+      "signal": "SHORT",
+      "entry": 0.4966,
+      "created": 1798884159.725409
+    },
+    {
+      "symbol": "LINK/USDT",
+      "signal": "SHORT",
+      "entry": 7.081,
+      "created": 1798884159.7254097
+    },
+    {
+      "symbol": "SEI/USDT",
+      "signal": "SHORT",
+      "entry": 0.02814,
+      "created": 1798884159.7254105
     }
   ],
-  "total": 3752,
-  "hits": 1737,
+  "total": 3762,
+  "hits": 1746,
   "resolved": [
     {
       "id": "KCS/USDT|SHORT|1792471049.6840045",
@@ -13952,6 +13952,86 @@
       "created": 1798841941.543805,
       "hit": true,
       "resolved_at": 1798858333.0445867
+    },
+    {
+      "id": "XRP/USDT|SHORT|1798858333.04579",
+      "symbol": "XRP/USDT",
+      "signal": "SHORT",
+      "created": 1798858333.04579,
+      "hit": true,
+      "resolved_at": 1798884159.723207
+    },
+    {
+      "id": "SUI/USDT|SHORT|1798858333.0457907",
+      "symbol": "SUI/USDT",
+      "signal": "SHORT",
+      "created": 1798858333.0457907,
+      "hit": true,
+      "resolved_at": 1798884159.723207
+    },
+    {
+      "id": "PEPE/USDT|SHORT|1798858333.045791",
+      "symbol": "PEPE/USDT",
+      "signal": "SHORT",
+      "created": 1798858333.045791,
+      "hit": true,
+      "resolved_at": 1798884159.723207
+    },
+    {
+      "id": "SHIB/USDT|SHORT|1798858333.0457911",
+      "symbol": "SHIB/USDT",
+      "signal": "SHORT",
+      "created": 1798858333.0457911,
+      "hit": false,
+      "resolved_at": 1798884159.723207
+    },
+    {
+      "id": "ARB/USDT|SHORT|1798858333.0458012",
+      "symbol": "ARB/USDT",
+      "signal": "SHORT",
+      "created": 1798858333.0458012,
+      "hit": true,
+      "resolved_at": 1798884159.723207
+    },
+    {
+      "id": "DOT/USDT|SHORT|1798858333.0458016",
+      "symbol": "DOT/USDT",
+      "signal": "SHORT",
+      "created": 1798858333.0458016,
+      "hit": true,
+      "resolved_at": 1798884159.723207
+    },
+    {
+      "id": "LTC/USDT|SHORT|1798858333.0458016",
+      "symbol": "LTC/USDT",
+      "signal": "SHORT",
+      "created": 1798858333.0458016,
+      "hit": true,
+      "resolved_at": 1798884159.723207
+    },
+    {
+      "id": "ASTER/USDT|SHORT|1798858333.0458035",
+      "symbol": "ASTER/USDT",
+      "signal": "SHORT",
+      "created": 1798858333.0458035,
+      "hit": true,
+      "resolved_at": 1798884159.723207
+    },
+    {
+      "id": "LINK/USDT|SHORT|1798858333.045804",
+      "symbol": "LINK/USDT",
+      "signal": "SHORT",
+      "created": 1798858333.045804,
+      "hit": true,
+      "resolved_at": 1798884159.723207
+    },
+    {
+      "id": "TAO/USDT|SHORT|1798858333.0458045",
+      "symbol": "TAO/USDT",
+      "signal": "SHORT",
+      "created": 1798858333.0458045,
+      "hit": true,
+      "resolved_at": 1798884159.723207
     }
   ]
 }
